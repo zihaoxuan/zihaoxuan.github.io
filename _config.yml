@@ -6,8 +6,8 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "zihaoxuan's homepage"
-description              : "Postdoctoral fellow of HKUST and ACCESS. Focusing on efficient neural network algorithms and their implementation on chips.  "
+title                    : "Zihao Xuan | Academic Homepage"
+description              : "Postdoctoral Fellow at HKUST and ACCESS (InnoHK). Focusing on efficient neural network algorithms and their implementation on chips."
 repository               : "ZihaoXuan/zihaoxuan.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -22,12 +22,14 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Zihao Xuan"
+  name_cn          : "宣自豪"
   avatar           : "images/41c9f84dff385f226e2ab8e4c3617fb.jpg"
-  bio              : "The Hong Kong University of Science and Technology (HKUST)"
+  bio              : "Postdoctoral Fellow · HKUST & ACCESS (InnoHK)"
   location         : "Hong Kong, SAR, China"
-  employer         :
+  employer         : "HKUST & ACCESS"
+  wechat           : "WeChat: ZihaoXUAN-numX"
   pubmed           : 
-  googlescholar    : "https://scholar.google.com.hk/citations?user=v9wNPcgAAAAJ&hl=zh-CN"
+  googlescholar    : "https://scholar.google.com/citations?user=v9wNPcgAAAAJ"
   email            : "zihaoxuan@ust.hk"
   researchgate     : "https://www.researchgate.net/profile/Zihao-Xuan?ev=hdr_xprf"
   uri              :
@@ -37,15 +39,15 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "github ZihaoXuan"
+  github           : "ZihaoXuan"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "linkedin Zihao Xuan"
+  linkedin         : # e.g., "your-linkedin-slug"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : "https://orcid.org/my-orcid?orcid=0000-0002-4573-4556"
+  orcid            : "https://orcid.org/0000-0002-4573-4556"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
