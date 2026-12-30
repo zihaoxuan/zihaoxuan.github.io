@@ -32,7 +32,7 @@ redirect_from:
   </div>
 </div>
 
-I am currently a Postdoctoral Fellow at the [AI Chip Center for Emerging Smart Systems (ACCESS)](https://inno-access.hk/){:target="_blank" rel="noopener noreferrer"}, [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/){:target="_blank" rel="noopener noreferrer"}, working with Prof. Fengbin Tu. I received my Ph.D. in Circuits and Systems from the [University of Science and Technology of China (USTC)](https://www.ustc.edu.cn/){:target="_blank" rel="noopener noreferrer"} in 2023 under the supervision of Prof. Yi Kang, and my B.S. in Electronic Packaging Technology from [Xidian University](https://en.xidian.edu.cn/){:target="_blank" rel="noopener noreferrer"} in 2017 (Rank 1/33).
+I am currently a Postdoctoral Fellow at the [AI Chip Center for Emerging Smart Systems (ACCESS)](https://inno-access.hk/){:target="_blank" rel="noopener noreferrer"}, [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/){:target="_blank" rel="noopener noreferrer"}. I received my Ph.D. in Circuits and Systems from the [University of Science and Technology of China (USTC)](https://www.ustc.edu.cn/){:target="_blank" rel="noopener noreferrer"} in 2023 under the supervision of Prof. Yi Kang, and my B.S. in Electronic Packaging Technology from [Xidian University](https://en.xidian.edu.cn/){:target="_blank" rel="noopener noreferrer"} in 2017 (Rank 1/33).
 
 My research targets efficient AI computing systems through cross-layer **Algorithm–Circuit–Architecture–Chip** co-optimization, spanning neural network hardware accelerators, computing-in-memory (CIM) macros, and emerging device-driven intelligent circuits. I have published over 20 papers in leading international conferences and journals including ICML, DAC, CICC, ICCAD, ASP-DAC, ISCAS, IEEE TCAD, IEEE TCAS-II, IEEE TVLSI, ACM TODAES, Chip, and Advanced Functional Materials.
 
@@ -247,7 +247,7 @@ My research targets efficient AI computing systems through cross-layer **Algorit
     <span class="cv-date">2023.10 – Present</span>
     <span class="cv-body">
       <span class="cv-role">Postdoctoral Fellow</span>, <span class="cv-org">AI Chip Center for Emerging Smart Systems (ACCESS), HKUST</span>
-      <span class="cv-detail">Advisor: Prof. Fengbin Tu &middot; Focus: LLM inference accelerators, digital CIM architectures, hardware-software co-design.</span>
+      <span class="cv-detail">Focus: LLM inference accelerators, digital CIM architectures, hardware-software co-design.</span>
     </span>
   </li>
   <li class="cv-item">
