@@ -126,6 +126,11 @@ author_profile: true
   <p class="pub-legend">* Corresponding Author, &dagger; Co-First Author &middot; <a href="/publications/">View all 26 publications &rarr;</a></p>
   <ul class="pub-list">
     <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[ASP-DAC]</span> AutoIsing: An Automated Compiler for Programmable Ising Machine</div>
+      <div class="pub-authors">Yi Deng&dagger;, <span class="author-me">Zihao Xuan&dagger;</span>, Ning Lin, Kwunhang Wong, Han Wang, and Zhongrui Wang</div>
+      <div class="pub-venue-line">ASP-DAC 2027</div>
+    </li>
+    <li class="pub-item">
       <div class="pub-title"><span class="pub-abbr">[ICML]</span> Bring Future Vision: Dynamic Computation Allocation Guided by Lightweight Feature Forecaster</div>
       <div class="pub-authors">Chao Han, Yijuan Liang, <span class="author-me">Zihao Xuan</span>, Daokuan Wu, Wei Zhang, and Xiaoyu Shen</div>
       <div class="pub-venue-line">ICML 2026 <span class="pub-venue-note">&middot; CCF-A Conference</span></div>
@@ -303,6 +308,11 @@ author_profile: true
   <h2 class="section-heading">代表性论文与主要专利</h2>
   <p class="pub-legend">* 通讯作者，&dagger; 共同第一作者 &middot; <a href="/publications/">查看全部 26 篇完整论文列表 &rarr;</a></p>
   <ul class="pub-list">
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[ASP-DAC]</span> AutoIsing: An Automated Compiler for Programmable Ising Machine</div>
+      <div class="pub-authors">Yi Deng&dagger;, <span class="author-me">Zihao Xuan&dagger;</span>, Ning Lin, Kwunhang Wong, Han Wang, and Zhongrui Wang</div>
+      <div class="pub-venue-line">ASP-DAC 2027</div>
+    </li>
     <li class="pub-item">
       <div class="pub-title"><span class="pub-abbr">[ICML]</span> Bring Future Vision: Dynamic Computation Allocation Guided by Lightweight Feature Forecaster</div>
       <div class="pub-authors">Chao Han, Yijuan Liang, <span class="author-me">Zihao Xuan</span>, Daokuan Wu, Wei Zhang, and Xiaoyu Shen</div>

@@ -11,7 +11,7 @@ author_profile: true
 <ul class="pub-list">
   <li class="pub-item">
     <div class="pub-title"><span class="pub-abbr">[ASP-DAC]</span> AutoIsing: An Automated Compiler for Programmable Ising Machine</div>
-    <div class="pub-authors">Yi Deng, <span class="author-me">Zihao Xuan</span>, Ning Lin, Kwunhang Wong, Han Wang, and Zhongrui Wang</div>
+    <div class="pub-authors">Yi Deng&dagger;, <span class="author-me">Zihao Xuan&dagger;</span>, Ning Lin, Kwunhang Wong, Han Wang, and Zhongrui Wang</div>
     <div class="pub-venue-line">ASP-DAC 2027</div>
   </li>
 
