@@ -446,6 +446,14 @@ a {
     margin: 0 0 0.9rem 0;
   }
 
+  > p,
+  .cv-pane > p {
+    text-align: justify;
+    text-justify: inter-word;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
+
   a {
     color: var(--suat-purple);
     text-decoration: none;
