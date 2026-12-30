@@ -6,8 +6,10 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Zihao Xuan | Academic Homepage"
-description              : "Postdoctoral Fellow at HKUST and ACCESS (InnoHK). Focusing on efficient neural network algorithms and their implementation on chips."
+title                    : "Zihao Xuan (宣自豪) | Academic Homepage"
+description              : "Zihao Xuan (宣自豪), Postdoctoral Fellow at HKUST & ACCESS (InnoHK). Research on AI accelerators, Computing-in-Memory (CIM), and hardware-software co-design."
+url                      : "https://zihaoxuan.github.io"
+baseurl                  : ""
 repository               : "ZihaoXuan/zihaoxuan.github.io"
 google_scholar_stats_use_cdn : true
 
