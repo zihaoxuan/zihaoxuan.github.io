@@ -1,19 +1,16 @@
-# main links
+# main navigation
 main:
   - title: "About"
-    url: "#about-me"
-
-  - title: "News"
-    url: "#news"
+    url: "/"
 
   - title: "Publications"
-    url: "#publications"
+    url: "/publications/"
 
   - title: "Education"
-    url: "#education"
+    url: "/education/"
 
   - title: "Honors"
-    url: "#honors"
+    url: "/honors/"
 
   - title: "Service"
-    url: "#service"
+    url: "/service/"

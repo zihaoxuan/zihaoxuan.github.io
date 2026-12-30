@@ -4,9 +4,15 @@
       <nav id="site-nav" class="greedy-nav">
         <button><div class="navicon"></div></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="#about-me">{{ site.author.name | default: "Homepage" }}</a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="{{ '/' | relative_url }}">{{ site.author.name | default: "Homepage" }}</a></li>
           {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            {% assign is_active = false %}
+            {% if link.url == '/' and page.url == '/' %}
+              {% assign is_active = true %}
+            {% elsif link.url != '/' and page.url == link.url %}
+              {% assign is_active = true %}
+            {% endif %}
+            <li class="masthead__menu-item{% if is_active %} is-active{% endif %}"><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>
