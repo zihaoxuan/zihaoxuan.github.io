@@ -6,6 +6,8 @@ author_profile: true
 redirect_from: 
   - /about/
   - /about.html
+  - /education/
+  - /honors/
 ---
 
 <div id="about-me" class="scholar-hero">
@@ -87,5 +89,81 @@ My research targets efficient AI computing systems through cross-layer **Algorit
   <li class="news-item">
     <span class="news-date">2025.06</span>
     <span class="news-text">Two papers (<strong>YOCO</strong> and <strong>SeDA</strong>) accepted by <strong>DAC 2025</strong>. <span class="badge-highlight">CCF-A</span></span>
+  </li>
+</ul>
+
+<h2 id="education" class="section-heading">Education &amp; Experience</h2>
+
+<h3 class="subsection-heading">Work Experience</h3>
+<ul class="cv-list">
+  <li class="cv-item">
+    <span class="cv-date">2026.08 – Present</span>
+    <span class="cv-body">
+      <span class="cv-role">Assistant Professor</span>, <span class="cv-org">Shenzhen University of Advanced Technology (SUAT), Shenzhen, China</span>
+    </span>
+  </li>
+  <li class="cv-item">
+    <span class="cv-date">2023.10 – Present</span>
+    <span class="cv-body">
+      <span class="cv-role">Postdoctoral Fellow</span>, <span class="cv-org">AI Chip Center for Emerging Smart Systems (ACCESS), HKUST, Hong Kong</span>
+      <span class="cv-detail">Focus: LLM inference accelerators, digital CIM architectures, hardware-software co-design.</span>
+    </span>
+  </li>
+  <li class="cv-item">
+    <span class="cv-date">2023.06 – 2023.10</span>
+    <span class="cv-body">
+      <span class="cv-role">Senior Engineer</span>, <span class="cv-org">ChangXin Memory Technologies (CXMT)</span>
+      <span class="cv-detail">Focus: DRAM data path design.</span>
+    </span>
+  </li>
+</ul>
+
+<h3 class="subsection-heading">Education</h3>
+<ul class="cv-list">
+  <li class="cv-item">
+    <span class="cv-date">2017.09 – 2023.06</span>
+    <span class="cv-body">
+      <span class="cv-role">Ph.D. in Circuits and Systems</span>, <span class="cv-org">School of Microelectronics, University of Science and Technology of China (USTC)</span>
+      <span class="cv-detail">Advisor: Prof. Yi Kang &middot; Dissertation: <em>Computing-in-Memory Circuits and Systems for Edge Neural Network Accelerators</em>.</span>
+    </span>
+  </li>
+  <li class="cv-item">
+    <span class="cv-date">2013.09 – 2017.06</span>
+    <span class="cv-body">
+      <span class="cv-role">B.S. in Electronic Packaging Technology</span>, <span class="cv-org">School of Mechano-Electronic Engineering, Xidian University (XDU)</span> <span class="cv-note">GPA: 3.86/4.00 &middot; Rank: 1/33</span>
+    </span>
+  </li>
+</ul>
+
+<h2 id="honors" class="section-heading">Honors &amp; Awards</h2>
+
+<ul class="cv-list">
+  <li class="cv-item">
+    <span class="cv-date">2025</span>
+    <span class="cv-body"><span class="cv-role">IEEE ASICON Best Paper Award</span> <span class="cv-note">Sole Corresponding Author</span></span>
+  </li>
+  <li class="cv-item">
+    <span class="cv-date">2023 – Present</span>
+    <span class="cv-body"><span class="cv-role">Hong Kong Innovation and Technology Funding</span></span>
+  </li>
+  <li class="cv-item">
+    <span class="cv-date">2017, 19, 21, 22</span>
+    <span class="cv-body"><span class="cv-role">First-Class Academic Scholarship</span>, <span class="cv-org">University of Science and Technology of China (USTC)</span></span>
+  </li>
+  <li class="cv-item">
+    <span class="cv-date">2019</span>
+    <span class="cv-body"><span class="cv-role">Guanghua Scholarship</span></span>
+  </li>
+  <li class="cv-item">
+    <span class="cv-date">2017</span>
+    <span class="cv-body"><span class="cv-role">Outstanding Graduate of Xidian University</span></span>
+  </li>
+  <li class="cv-item">
+    <span class="cv-date">2016</span>
+    <span class="cv-body"><span class="cv-role">National Scholarship</span></span>
+  </li>
+  <li class="cv-item">
+    <span class="cv-date">2015</span>
+    <span class="cv-body"><span class="cv-role">National Inspirational Scholarship</span></span>
   </li>
 </ul>

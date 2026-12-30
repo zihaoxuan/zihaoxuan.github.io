@@ -51,6 +51,13 @@ author_profile: true
       </span>
     </li>
     <li class="cv-item">
+      <span class="cv-date">2023.06 – 2023.10</span>
+      <span class="cv-body">
+        <span class="cv-role">Senior Engineer</span>, <span class="cv-org">ChangXin Memory Technologies (CXMT)</span>
+        <span class="cv-detail">Focus: DRAM data path design.</span>
+      </span>
+    </li>
+    <li class="cv-item">
       <span class="cv-date">2017.09 – 2023.06</span>
       <span class="cv-body">
         <span class="cv-role">Ph.D. in Circuits and Systems</span>, <span class="cv-org">University of Science and Technology of China (USTC), Hefei, China</span>
@@ -225,6 +232,13 @@ author_profile: true
       <span class="cv-body">
         <span class="cv-role">博士后研究员</span>，<span class="cv-org">香港科技大学（HKUST）智能芯片与系统研发中心（ACCESS），中国香港</span>
         <span class="cv-detail">研究方向：大语言模型推理加速器、数字存内计算架构、软硬件协同优化。</span>
+      </span>
+    </li>
+    <li class="cv-item">
+      <span class="cv-date">2023.06 – 2023.10</span>
+      <span class="cv-body">
+        <span class="cv-role">高级工程师</span>，<span class="cv-org">长鑫存储科技有限公司（CXMT）</span>
+        <span class="cv-detail">主要方向：DRAM 数据通路设计。</span>
       </span>
     </li>
     <li class="cv-item">
