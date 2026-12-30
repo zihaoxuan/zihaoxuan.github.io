@@ -16,7 +16,7 @@ author_profile: true
 </h3>
 <ul class="service-list">
   <li class="lang-en"><strong>Guest Editor</strong>, <em>Electronics</em> — Special Issue on AI Chip Architecture and Computing-in-Memory.</li>
-  <li class="lang-zh"><strong>期刊客座编辑</strong>，<em>Electronics</em> — 专题特刊：AI 芯片架构与存内计算（AI Chip Architecture and Computing-in-Memory）。</li>
+  <li class="lang-zh"><strong>期刊客座编辑</strong>，<em>Electronics</em> — 专题特刊：AI 芯片架构与存内计算。</li>
 </ul>
 
 <h3 class="subsection-heading">

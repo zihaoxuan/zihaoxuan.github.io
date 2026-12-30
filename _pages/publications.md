@@ -175,7 +175,7 @@ author_profile: true
   <span class="lang-zh">主要专利</span>
 </h2>
 <ul class="patent-list">
-  <li>A Lossless Digital Computing-in-Memory Accelerator for Pipelined MLA Computation <span class="patent-cn">(一种计算无损的数字存内计算加速器用于流水线 MLA 计算)</span></li>
-  <li>A 1T1R-Based Synaptic Array Circuit Supporting Signed Weight Coefficients <span class="patent-cn">(基于 1T1R 的可实现带符号权重系数的突触阵列电路)</span></li>
-  <li>A High-Efficiency Direct Function-Mapping Analog-to-Digital Conversion Circuit <span class="patent-cn">(一种高效直接功能函数映射模数转换电路)</span></li>
+  <li><span class="lang-en">A Lossless Digital Computing-in-Memory Accelerator for Pipelined MLA Computation</span><span class="lang-zh">一种计算无损的数字存内计算加速器用于流水线 MLA 计算</span></li>
+  <li><span class="lang-en">A 1T1R-Based Synaptic Array Circuit Supporting Signed Weight Coefficients</span><span class="lang-zh">基于 1T1R 的可实现带符号权重系数的突触阵列电路</span></li>
+  <li><span class="lang-en">A High-Efficiency Direct Function-Mapping Analog-to-Digital Conversion Circuit</span><span class="lang-zh">一种高效直接功能函数映射模数转换电路</span></li>
 </ul>

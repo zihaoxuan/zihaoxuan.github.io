@@ -9,8 +9,10 @@
   </div>
 
   <div class="author__content">
-    <h3 class="author__name" itemprop="name">{{ author.name }}</h3>
-    {% if author.name_cn %}<span class="author__name-cn">{{ author.name_cn }}</span>{% endif %}
+    <h3 class="author__name" itemprop="name">
+      <span class="lang-en">{{ author.name }}</span>
+      <span class="lang-zh">{{ author.name_cn | default: author.name }}</span>
+    </h3>
     {% if author.bio %}
       <p class="author__bio" itemprop="description">
         <span class="lang-en">{{ author.bio }}</span>

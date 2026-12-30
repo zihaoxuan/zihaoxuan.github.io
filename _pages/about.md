@@ -15,7 +15,10 @@ redirect_from:
     <span class="lang-en">AI Chips &middot; Computing-in-Memory &middot; Hardware-Software Co-Design</span>
     <span class="lang-zh">AI 芯片 &middot; 存内计算 &middot; 软硬件协同设计</span>
   </span>
-  <h1 class="scholar-hero__title">Zihao Xuan <span class="cn-name">宣自豪</span></h1>
+  <h1 class="scholar-hero__title">
+    <span class="lang-en">Zihao Xuan</span>
+    <span class="lang-zh">宣自豪</span>
+  </h1>
   <p class="scholar-hero__subtitle">
     <span class="lang-en">Postdoctoral Fellow, AI Chip Center for Emerging Smart Systems (ACCESS), HKUST</span>
     <span class="lang-zh">博士后研究员，香港科技大学智能芯片与系统研发中心（HKUST ACCESS）</span>
@@ -36,11 +39,11 @@ redirect_from:
 
 <p class="lang-en">I am currently a Postdoctoral Fellow at the <a href="https://inno-access.hk/" target="_blank" rel="noopener noreferrer">AI Chip Center for Emerging Smart Systems (ACCESS)</a>, <a href="https://hkust.edu.hk/" target="_blank" rel="noopener noreferrer">The Hong Kong University of Science and Technology (HKUST)</a>, working with Dr. Xiao Huo and Prof. Fengbin Tu. I received my Ph.D. in Circuits and Systems from the <a href="https://www.ustc.edu.cn/" target="_blank" rel="noopener noreferrer">University of Science and Technology of China (USTC)</a> in 2023 under the supervision of Prof. Yi Kang, and my B.S. in Electronic Packaging Technology from <a href="https://en.xidian.edu.cn/" target="_blank" rel="noopener noreferrer">Xidian University</a> in 2017 (Rank 1/33).</p>
 
-<p class="lang-en">My research targets efficient AI computing systems through cross-layer <strong>Algorithm–Circuit–Architecture–Chip</strong> co-optimization, spanning neural network hardware accelerators, computing-in-memory (CIM) macros, and emerging device-driven intelligent circuits. I have published over 20 papers in leading international conferences and journals including ICML, ICLR, DAC, CICC, ICCAD, ASP-DAC, ISCAS, IEEE TCAD, IEEE TCAS-II, IEEE TVLSI, ACM TODAES, Chip, and Advanced Functional Materials. See the <a href="/publications/">Publications</a> page for the full list.</p>
+<p class="lang-en">My research targets efficient AI computing systems through cross-layer <strong>Algorithm–Circuit–Architecture–Chip</strong> co-optimization, spanning neural network hardware accelerators, computing-in-memory (CIM) macros, and emerging device-driven intelligent circuits. I have published over 20 papers in leading international conferences and journals including ICLR, ICML, DAC, CICC, IEEE TCAD, IEEE TCAS-II, and IEEE TVLSI. See the <a href="/publications/">Publications</a> page for the full list.</p>
 
 <p class="lang-zh">我目前在香港科技大学（<a href="https://hkust.edu.hk/" target="_blank" rel="noopener noreferrer">HKUST</a>）<a href="https://inno-access.hk/" target="_blank" rel="noopener noreferrer">智能芯片与系统研发中心（ACCESS）</a>担任博士后研究员，与霍晓博士、涂锋斌教授开展合作研究。2023 年于<a href="https://www.ustc.edu.cn/" target="_blank" rel="noopener noreferrer">中国科学技术大学（USTC）</a>获电路与系统专业工学博士学位（导师：康一教授），2017 年于<a href="https://en.xidian.edu.cn/" target="_blank" rel="noopener noreferrer">西安电子科技大学</a>获电子封装技术专业工学学士学位（专业排名 1/33）。</p>
 
-<p class="lang-zh">我的研究面向高效人工智能计算系统，聚焦<strong>“算法–电路–架构–芯片”</strong>跨层协同优化，涵盖神经网络硬件加速器、存内计算（CIM）宏电路以及新型器件驱动的智能计算电路。已在 ICML、ICLR、DAC、CICC、ICCAD、ASP-DAC、ISCAS、IEEE TCAD、IEEE TCAS-II、IEEE TVLSI、ACM TODAES、Chip、Advanced Functional Materials 等国际顶级会议与期刊发表论文 20 余篇，完整列表请见<a href="/publications/">论文页面</a>。</p>
+<p class="lang-zh">我的研究面向高效人工智能计算系统，聚焦<strong>“算法–电路–架构–芯片”</strong>跨层协同优化，涵盖神经网络硬件加速器、存内计算（CIM）宏电路以及新型器件驱动的智能计算电路。已在 ICLR、ICML、DAC、CICC、IEEE TCAD、IEEE TCAS-II、IEEE TVLSI 等国际顶级会议与期刊发表论文 20 余篇，完整列表请见<a href="/publications/">论文页面</a>。</p>
 
 <div class="research-grid">
   <div class="research-card research-card--illustrated">
@@ -136,12 +139,12 @@ redirect_from:
   <li class="news-item">
     <span class="news-date">2026.04</span>
     <span class="news-text lang-en">Our paper <strong>D2CIM</strong> accepted for oral presentation at <strong>IEEE CICC 2026</strong>. <span class="badge-highlight">Top IC Conf.</span> <span class="badge-highlight badge-highlight--soft">Oral</span></span>
-    <span class="news-text lang-zh">论文 <strong>D2CIM</strong> 被 <strong>IEEE CICC 2026</strong> 录用为口头报告。<span class="badge-highlight">顶级芯片会议</span> <span class="badge-highlight badge-highlight--soft">Oral</span></span>
+    <span class="news-text lang-zh">论文 <strong>D2CIM</strong> 被 <strong>IEEE CICC 2026</strong> 录用为口头报告。<span class="badge-highlight">顶级芯片会议</span> <span class="badge-highlight badge-highlight--soft">口头报告</span></span>
   </li>
   <li class="news-item">
     <span class="news-date">2025.08</span>
     <span class="news-text lang-en">Our paper <strong>CDCC</strong> (corresponding author) won the <strong>Best Paper Award</strong> at <strong>IEEE ASICON 2025</strong>. <span class="badge-highlight badge-highlight--gold">Best Paper</span></span>
-    <span class="news-text lang-zh">作为唯一通讯作者的论文 <strong>CDCC</strong> 荣获 <strong>IEEE ASICON 2025 最佳论文奖</strong>。<span class="badge-highlight badge-highlight--gold">Best Paper</span></span>
+    <span class="news-text lang-zh">作为唯一通讯作者的论文 <strong>CDCC</strong> 荣获 <strong>IEEE ASICON 2025 最佳论文奖</strong>。<span class="badge-highlight badge-highlight--gold">最佳论文</span></span>
   </li>
   <li class="news-item">
     <span class="news-date">2025.06</span>
