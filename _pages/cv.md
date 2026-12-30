@@ -123,7 +123,7 @@ author_profile: true
   </div>
 
   <h2 class="section-heading">Selected Publications &amp; Patents</h2>
-  <p class="pub-legend">* Corresponding Author, &dagger; Co-First Author &middot; <a href="/publications/">View all 24 publications &rarr;</a></p>
+  <p class="pub-legend">* Corresponding Author, &dagger; Co-First Author &middot; <a href="/publications/">View all 26 publications &rarr;</a></p>
   <ul class="pub-list">
     <li class="pub-item">
       <div class="pub-title"><span class="pub-abbr">[ICML]</span> Bring Future Vision: Dynamic Computation Allocation Guided by Lightweight Feature Forecaster</div>
@@ -301,7 +301,7 @@ author_profile: true
   </div>
 
   <h2 class="section-heading">代表性论文与主要专利</h2>
-  <p class="pub-legend">* 通讯作者，&dagger; 共同第一作者 &middot; <a href="/publications/">查看全部 24 篇完整论文列表 &rarr;</a></p>
+  <p class="pub-legend">* 通讯作者，&dagger; 共同第一作者 &middot; <a href="/publications/">查看全部 26 篇完整论文列表 &rarr;</a></p>
   <ul class="pub-list">
     <li class="pub-item">
       <div class="pub-title"><span class="pub-abbr">[ICML]</span> Bring Future Vision: Dynamic Computation Allocation Guided by Lightweight Feature Forecaster</div>

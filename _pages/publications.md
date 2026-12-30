@@ -10,6 +10,18 @@ author_profile: true
 
 <ul class="pub-list">
   <li class="pub-item">
+    <div class="pub-title"><span class="pub-abbr">[ASP-DAC]</span> AutoIsing: An Automated Compiler for Programmable Ising Machine</div>
+    <div class="pub-authors">Yi Deng, <span class="author-me">Zihao Xuan</span>, Ning Lin, Kwunhang Wong, Han Wang, and Zhongrui Wang</div>
+    <div class="pub-venue-line">ASP-DAC 2027</div>
+  </li>
+
+  <li class="pub-item">
+    <div class="pub-title"><span class="pub-abbr">[ICCAD]</span> HFSCIM: Hybrid FeFET-SRAM CIM Architecture for Continuous-Time Inference and Online Reinforcement Learning</div>
+    <div class="pub-authors">Hegan Chen, <span class="author-me">Zihao Xuan</span>, Yewen Li, Ning Lin, Jia Chen, Yan Zeng, Jichang Yang, Songqi Wang, Han Wang, and Zhongrui Wang</div>
+    <div class="pub-venue-line">IEEE/ACM ICCAD 2026 <span class="pub-venue-note">&middot; CCF-B Conference</span></div>
+  </li>
+
+  <li class="pub-item">
     <div class="pub-title"><span class="pub-abbr">[ICML]</span> Bring Future Vision: Dynamic Computation Allocation Guided by Lightweight Feature Forecaster</div>
     <div class="pub-authors">Chao Han, Yijuan Liang, <span class="author-me">Zihao Xuan</span>, Daokuan Wu, Wei Zhang, and Xiaoyu Shen</div>
     <div class="pub-venue-line">ICML 2026 <span class="pub-venue-note">&middot; CCF-A Conference (Regular Paper)</span></div>
