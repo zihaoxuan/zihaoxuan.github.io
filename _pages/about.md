@@ -56,6 +56,10 @@ My research targets efficient AI computing systems through cross-layer **Algorit
 
 <ul class="news-list">
   <li class="news-item">
+    <span class="news-date">2026.08</span>
+    <span class="news-text">Joined <a href="https://www.suat-sz.edu.cn/" target="_blank" rel="noopener noreferrer"><strong>Shenzhen University of Advanced Technology (SUAT)</strong></a> as an <strong>Assistant Professor</strong>. <span class="badge-highlight">New Position</span></span>
+  </li>
+  <li class="news-item">
     <span class="news-date">2026</span>
     <span class="news-text">One collaborative paper accepted by <strong>ASP-DAC 2027</strong>. Congrats, Yi Deng!</span>
   </li>
