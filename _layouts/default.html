@@ -28,7 +28,8 @@ layout: compress
     </div>
 
     <footer class="site-footer">
-      <p>&copy; {{ site.time | date: '%Y' }} <strong>{{ site.author.name }}</strong> &middot; AI Chip &amp; Efficient Neural Network Research</p>
+      <p class="lang-en">&copy; {{ site.time | date: '%Y' }} <strong>{{ site.author.name }}</strong> &middot; AI Chip &amp; Efficient Neural Network Research</p>
+      <p class="lang-zh">&copy; {{ site.time | date: '%Y' }} <strong>{{ site.author.name_cn | default: site.author.name }}</strong> &middot; 智能芯片与高效神经网络架构研究</p>
     </footer>
 
     {% include scripts.html %}

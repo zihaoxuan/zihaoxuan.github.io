@@ -11,7 +11,12 @@
   <div class="author__content">
     <h3 class="author__name" itemprop="name">{{ author.name }}</h3>
     {% if author.name_cn %}<span class="author__name-cn">{{ author.name_cn }}</span>{% endif %}
-    {% if author.bio %}<p class="author__bio" itemprop="description">{{ author.bio }}</p>{% endif %}
+    {% if author.bio %}
+      <p class="author__bio" itemprop="description">
+        <span class="lang-en">{{ author.bio }}</span>
+        <span class="lang-zh">博士后研究员 &middot; 香港科技大学 ACCESS</span>
+      </p>
+    {% endif %}
   </div>
 
   <div class="author__divider"></div>
@@ -19,10 +24,10 @@
   <div class="author__urls-wrapper">
     <ul class="author__urls social-icons">
       {% if author.location %}
-        <li class="author__meta-item"><i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> <span>{{ author.location }}</span></li>
+        <li class="author__meta-item"><i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> <span class="lang-en">{{ author.location }}</span><span class="lang-zh">中国香港</span></li>
       {% endif %}
       {% if author.employer %}
-        <li class="author__meta-item"><i class="fas fa-fw fa-university" aria-hidden="true"></i> <span>{{ author.employer }}</span></li>
+        <li class="author__meta-item"><i class="fas fa-fw fa-university" aria-hidden="true"></i> <span class="lang-en">{{ author.employer }}</span><span class="lang-zh">香港科技大学 ACCESS</span></li>
       {% endif %}
       {% if author.wechat %}
         <li class="author__meta-item"><i class="fab fa-fw fa-weixin" aria-hidden="true"></i> <span>{{ author.wechat }}</span></li>

@@ -1,4 +1,32 @@
 <script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
 
+<script>
+  function setSiteLang(lang) {
+    var normalized = (lang === 'zh') ? 'zh' : 'en';
+    document.documentElement.setAttribute('data-lang', normalized);
+    var enBtn = document.getElementById('site-lang-en');
+    var zhBtn = document.getElementById('site-lang-zh');
+    if (enBtn) {
+      enBtn.classList.toggle('is-active', normalized === 'en');
+      enBtn.setAttribute('aria-pressed', String(normalized === 'en'));
+    }
+    if (zhBtn) {
+      zhBtn.classList.toggle('is-active', normalized === 'zh');
+      zhBtn.setAttribute('aria-pressed', String(normalized === 'zh'));
+    }
+    try {
+      localStorage.setItem('zihaoxuan_site_lang', normalized);
+      if (window.location.hash === '#zh' || window.location.hash === '#en') {
+        window.history.replaceState(null, '', '#' + normalized);
+      }
+    } catch (e) {}
+  }
+
+  (function () {
+    var current = document.documentElement.getAttribute('data-lang') || 'en';
+    setSiteLang(current);
+  })();
+</script>
+
 {% include analytics.html %}
 {% include fetch_google_scholar_stats.html %}

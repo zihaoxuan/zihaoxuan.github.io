@@ -5,8 +5,12 @@ excerpt: "Publications and Patents - Zihao Xuan"
 author_profile: true
 ---
 
-<h1 id="publications" class="section-heading">Publications</h1>
-<p class="pub-legend">* Corresponding Author, &dagger; Co-First Author &middot; Full record on <a href="https://scholar.google.com/citations?user=v9wNPcgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></p>
+<h1 id="publications" class="section-heading">
+  <span class="lang-en">Publications</span>
+  <span class="lang-zh">发表论文</span>
+</h1>
+<p class="pub-legend lang-en">* Corresponding Author, &dagger; Co-First Author &middot; Full record on <a href="https://scholar.google.com/citations?user=v9wNPcgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></p>
+<p class="pub-legend lang-zh">* 通讯作者，&dagger; 共同第一作者 &middot; 完整记录见 <a href="https://scholar.google.com/citations?user=v9wNPcgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></p>
 
 <ul class="pub-list">
   <li class="pub-item">
@@ -166,7 +170,10 @@ author_profile: true
   </li>
 </ul>
 
-<h2 id="patents" class="section-heading">Selected Patents</h2>
+<h2 id="patents" class="section-heading">
+  <span class="lang-en">Selected Patents</span>
+  <span class="lang-zh">主要专利</span>
+</h2>
 <ul class="patent-list">
   <li>A Lossless Digital Computing-in-Memory Accelerator for Pipelined MLA Computation <span class="patent-cn">(一种计算无损的数字存内计算加速器用于流水线 MLA 计算)</span></li>
   <li>A 1T1R-Based Synaptic Array Circuit Supporting Signed Weight Coefficients <span class="patent-cn">(基于 1T1R 的可实现带符号权重系数的突触阵列电路)</span></li>

@@ -157,6 +157,61 @@ a {
   display: block !important;
 }
 
+.masthead__menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+
+  .greedy-nav {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+}
+
+.masthead__lang-switch {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 8px;
+}
+
+.masthead__lang-btn {
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.88);
+  font-family: $global-font-family;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.24rem 0.62rem;
+  border-radius: 6px;
+  cursor: pointer;
+  line-height: 1.25;
+  transition: background-color 0.18s ease, color 0.18s ease;
+
+  &:hover {
+    color: #ffffff;
+  }
+
+  &.is-active {
+    background: #ffffff;
+    color: var(--suat-purple-deep);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.16);
+  }
+}
+
+/* Global EN / ZH visibility rules */
+html:not([data-lang="zh"]) .lang-zh {
+  display: none !important;
+}
+
+html[data-lang="zh"] .lang-en {
+  display: none !important;
+}
+
 /* ==========================================================================
    Two-Column Academic Grid Layout
    ========================================================================== */
@@ -1126,11 +1181,7 @@ a {
 }
 
 .cv-pane {
-  display: none;
-
-  &.is-active {
-    display: block;
-  }
+  display: block;
 }
 
 .cv-header-card {

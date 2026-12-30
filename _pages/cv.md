@@ -6,20 +6,21 @@ author_profile: true
 ---
 
 <div class="cv-toolbar">
-  <h1 id="cv-page-title" class="cv-toolbar__title">Curriculum Vitae</h1>
+  <h1 class="cv-toolbar__title">
+    <span class="lang-en">Curriculum Vitae</span>
+    <span class="lang-zh">个人简历 (CV)</span>
+  </h1>
   <div class="cv-toolbar__controls">
-    <div class="lang-switch" role="tablist" aria-label="CV Language Switcher">
-      <button type="button" id="btn-cv-en" class="lang-btn is-active" role="tab" aria-selected="true" onclick="setCvLang('en')">English</button>
-      <button type="button" id="btn-cv-zh" class="lang-btn" role="tab" aria-selected="false" onclick="setCvLang('zh')">中文</button>
-    </div>
-    <button type="button" id="btn-cv-print" class="cv-print-btn" onclick="window.print()">
-      <i class="fas fa-print" aria-hidden="true"></i> <span id="cv-print-label">Print / PDF</span>
+    <button type="button" class="cv-print-btn" onclick="window.print()">
+      <i class="fas fa-print" aria-hidden="true"></i>
+      <span class="lang-en">Print / PDF</span>
+      <span class="lang-zh">打印 / 导出 PDF</span>
     </button>
   </div>
 </div>
 
 <!-- ======================= ENGLISH CV ======================= -->
-<div id="cv-en" class="cv-pane is-active" lang="en">
+<div id="cv-en" class="cv-pane lang-en" lang="en">
   <div class="cv-header-card">
     <div class="cv-header-card__name">Zihao Xuan, Ph.D.</div>
     <p class="cv-header-card__meta">
@@ -203,7 +204,7 @@ author_profile: true
 </div>
 
 <!-- ======================= CHINESE CV ======================= -->
-<div id="cv-zh" class="cv-pane" lang="zh-CN">
+<div id="cv-zh" class="cv-pane lang-zh" lang="zh-CN">
   <div class="cv-header-card">
     <div class="cv-header-card__name">宣自豪 博士</div>
     <p class="cv-header-card__meta">
@@ -385,37 +386,3 @@ author_profile: true
     <li><strong>高影响力交叉学科与器件期刊审稿人：</strong>Advanced Functional Materials (2025)、Advanced Science (2025)、Sensors (2025) 等。</li>
   </ul>
 </div>
-
-<script>
-  function setCvLang(lang) {
-    var isZh = (lang === 'zh');
-    document.getElementById('cv-en').classList.toggle('is-active', !isZh);
-    document.getElementById('cv-zh').classList.toggle('is-active', isZh);
-    document.getElementById('btn-cv-en').classList.toggle('is-active', !isZh);
-    document.getElementById('btn-cv-zh').classList.toggle('is-active', isZh);
-    document.getElementById('btn-cv-en').setAttribute('aria-selected', String(!isZh));
-    document.getElementById('btn-cv-zh').setAttribute('aria-selected', String(isZh));
-    document.getElementById('cv-page-title').textContent = isZh ? '个人简历 (CV)' : 'Curriculum Vitae';
-    document.getElementById('cv-print-label').textContent = isZh ? '打印 / 导出 PDF' : 'Print / PDF';
-    try {
-      if (window.history && window.history.replaceState) {
-        window.history.replaceState(null, '', '#' + (isZh ? 'zh' : 'en'));
-      }
-      localStorage.setItem('zihaoxuan_cv_lang', isZh ? 'zh' : 'en');
-    } catch (e) {}
-  }
-
-  (function () {
-    var hash = (window.location.hash || '').replace('#', '').toLowerCase();
-    if (hash === 'zh' || hash === 'en') {
-      setCvLang(hash);
-      return;
-    }
-    try {
-      var saved = localStorage.getItem('zihaoxuan_cv_lang');
-      if (saved === 'zh' || saved === 'en') {
-        setCvLang(saved);
-      }
-    } catch (e) {}
-  })();
-</script>
