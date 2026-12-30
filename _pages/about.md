@@ -14,6 +14,7 @@ redirect_from:
   <p class="scholar-hero__subtitle">Postdoctoral Fellow, AI Chip Center for Emerging Smart Systems (ACCESS), HKUST</p>
   <div class="scholar-hero__actions">
     <a class="scholar-pill" href="mailto:zihaoxuan@ust.hk"><i class="fas fa-envelope" aria-hidden="true"></i> zihaoxuan@ust.hk</a>
+    <a class="scholar-pill" href="/cv/"><i class="fas fa-file-alt" aria-hidden="true"></i> CV (EN/中文)</a>
     <a class="scholar-pill" href="https://scholar.google.com/citations?user=v9wNPcgAAAAJ" target="_blank" rel="noopener noreferrer"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
     <a class="scholar-pill" href="https://orcid.org/0000-0002-4573-4556" target="_blank" rel="noopener noreferrer"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a>
     <a class="scholar-badge-img" href="https://scholar.google.com/citations?user=v9wNPcgAAAAJ" target="_blank" rel="noopener noreferrer">

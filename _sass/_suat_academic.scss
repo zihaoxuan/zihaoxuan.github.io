@@ -978,6 +978,206 @@ a {
 }
 
 /* ==========================================================================
+   Bilingual CV Page (English / Chinese Switcher & Print Support)
+   ========================================================================== */
+
+.cv-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--suat-border);
+}
+
+.cv-toolbar__title {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  font-family: $header-font-family;
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--suat-ink);
+
+  &:before,
+  &:after {
+    display: none !important;
+  }
+}
+
+.cv-toolbar__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  background: var(--suat-purple-soft);
+  border: 1px solid rgba(115, 32, 124, 0.22);
+  border-radius: 9px;
+}
+
+.lang-btn {
+  border: none;
+  background: transparent;
+  color: var(--suat-purple-deep);
+  font-family: $global-font-family;
+  font-size: 0.84rem;
+  font-weight: 600;
+  padding: 0.34rem 0.9rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease;
+
+  &:hover {
+    color: var(--suat-purple);
+  }
+
+  &.is-active {
+    background: var(--suat-purple);
+    color: #ffffff;
+    box-shadow: 0 2px 6px rgba(115, 32, 124, 0.25);
+  }
+}
+
+.cv-print-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid rgba(115, 32, 124, 0.28);
+  background: #ffffff;
+  color: var(--suat-purple-deep);
+  font-family: $global-font-family;
+  font-size: 0.83rem;
+  font-weight: 600;
+  padding: 0.38rem 0.85rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+
+  i {
+    color: var(--suat-purple);
+  }
+
+  &:hover {
+    background: var(--suat-purple);
+    color: #ffffff;
+    border-color: var(--suat-purple);
+
+    i {
+      color: #ffffff;
+    }
+  }
+}
+
+.cv-pane {
+  display: none;
+
+  &.is-active {
+    display: block;
+  }
+}
+
+.cv-header-card {
+  padding: 1.15rem 1.3rem;
+  margin-bottom: 1.4rem;
+  background: linear-gradient(135deg, #f8f3fa 0%, #ffffff 100%);
+  border: 1px solid var(--suat-border);
+  border-left: 4px solid var(--suat-purple);
+  border-radius: 0 10px 10px 0;
+}
+
+.cv-header-card__name {
+  font-family: $header-font-family;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--suat-ink);
+  margin: 0 0 0.25rem 0;
+  line-height: 1.25;
+}
+
+.cv-header-card__meta {
+  font-size: 0.88rem;
+  color: var(--suat-muted);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.cv-project {
+  padding: 0.9rem 1.05rem;
+  margin-bottom: 0.85rem;
+  background: #fcfafd;
+  border: 1px solid var(--suat-border);
+  border-left: 3px solid var(--suat-purple);
+  border-radius: 0 8px 8px 0;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.cv-project__title {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--suat-purple-deep);
+  margin: 0 0 0.45rem 0;
+  line-height: 1.4;
+}
+
+.cv-project__points {
+  margin: 0;
+  padding-left: 1.15rem;
+
+  li {
+    font-size: 0.895rem;
+    line-height: 1.62;
+    margin-bottom: 0.3rem;
+    color: var(--suat-text);
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--suat-ink);
+    }
+  }
+}
+
+@media print {
+  .masthead,
+  .sidebar,
+  .site-footer,
+  .cv-toolbar {
+    display: none !important;
+  }
+
+  body,
+  html,
+  #main,
+  .page,
+  .page__inner-wrap {
+    background: #ffffff !important;
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .cv-project,
+  .cv-header-card {
+    break-inside: avoid;
+  }
+}
+
+/* ==========================================================================
    Academic Footer
    ========================================================================== */
 

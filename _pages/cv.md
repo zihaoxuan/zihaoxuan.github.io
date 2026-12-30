@@ -1,0 +1,409 @@
+---
+permalink: /cv/
+title: "Curriculum Vitae"
+excerpt: "Curriculum Vitae (English / 中文) - Zihao Xuan"
+author_profile: true
+---
+
+<div class="cv-toolbar">
+  <h1 id="cv-page-title" class="cv-toolbar__title">Curriculum Vitae</h1>
+  <div class="cv-toolbar__controls">
+    <div class="lang-switch" role="tablist" aria-label="CV Language Switcher">
+      <button type="button" id="btn-cv-en" class="lang-btn is-active" role="tab" aria-selected="true" onclick="setCvLang('en')">English</button>
+      <button type="button" id="btn-cv-zh" class="lang-btn" role="tab" aria-selected="false" onclick="setCvLang('zh')">中文</button>
+    </div>
+    <button type="button" id="btn-cv-print" class="cv-print-btn" onclick="window.print()">
+      <i class="fas fa-print" aria-hidden="true"></i> <span id="cv-print-label">Print / PDF</span>
+    </button>
+  </div>
+</div>
+
+<!-- ======================= ENGLISH CV ======================= -->
+<div id="cv-en" class="cv-pane is-active" lang="en">
+  <div class="cv-header-card">
+    <div class="cv-header-card__name">Zihao Xuan, Ph.D.</div>
+    <p class="cv-header-card__meta">
+      Assistant Professor, Shenzhen University of Advanced Technology (SUAT) &middot; Postdoctoral Fellow, HKUST ACCESS<br>
+      Email: <a href="mailto:zihaoxuan@ust.hk">zihaoxuan@ust.hk</a> &middot;
+      <a href="https://scholar.google.com/citations?user=v9wNPcgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a> &middot;
+      <a href="https://orcid.org/0000-0002-4573-4556" target="_blank" rel="noopener noreferrer">ORCID</a> &middot;
+      <a href="https://github.com/ZihaoXuan" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </p>
+  </div>
+
+  <h2 class="section-heading">Biography</h2>
+  <p>Dr. Zihao Xuan is an Assistant Professor at Shenzhen University of Advanced Technology (SUAT, appointed Aug 2026) and a Postdoctoral Fellow at the AI Chip Center for Emerging Smart Systems (ACCESS), The Hong Kong University of Science and Technology (HKUST), working with Dr. Xiao Huo and Prof. Fengbin Tu. He received his Ph.D. in Circuits and Systems from the University of Science and Technology of China (USTC) in 2023 under the supervision of Prof. Yi Kang, and his B.S. in Electronic Packaging Technology from Xidian University (XDU) in 2017 (Rank 1/33).</p>
+  <p>His research focuses on efficient AI computing systems through cross-layer <strong>Algorithm&ndash;Circuit&ndash;Architecture&ndash;Chip</strong> co-optimization, covering neural network hardware accelerators, computing-in-memory (CIM) macros, and emerging device-driven intelligent circuits. He has published over 20 papers at leading conferences and journals including ICML, DAC, CICC, ICCAD, ASP-DAC, ISCAS, IEEE TCAD, IEEE TCAS-II, IEEE TVLSI, ACM TODAES, Chip, and Advanced Functional Materials, and serves as a Guest Editor for <em>Electronics</em> and regular reviewer for IEEE Transactions and top interdisciplinary journals.</p>
+
+  <h2 class="section-heading">Education &amp; Academic Appointments</h2>
+  <ul class="cv-list">
+    <li class="cv-item">
+      <span class="cv-date">2026.08 – Present</span>
+      <span class="cv-body">
+        <span class="cv-role">Assistant Professor</span>, <span class="cv-org">Shenzhen University of Advanced Technology (SUAT), Shenzhen, China</span>
+      </span>
+    </li>
+    <li class="cv-item">
+      <span class="cv-date">2023.10 – Present</span>
+      <span class="cv-body">
+        <span class="cv-role">Postdoctoral Fellow</span>, <span class="cv-org">AI Chip Center for Emerging Smart Systems (ACCESS), HKUST, Hong Kong</span>
+        <span class="cv-detail">Focus: LLM inference accelerators, digital CIM architectures, hardware-software co-design.</span>
+      </span>
+    </li>
+    <li class="cv-item">
+      <span class="cv-date">2017.09 – 2023.06</span>
+      <span class="cv-body">
+        <span class="cv-role">Ph.D. in Circuits and Systems</span>, <span class="cv-org">University of Science and Technology of China (USTC), Hefei, China</span>
+        <span class="cv-detail">Advisor: Prof. Yi Kang &middot; Dissertation: <em>Computing-in-Memory Circuits and Systems for Edge Neural Network Accelerators</em>.</span>
+      </span>
+    </li>
+    <li class="cv-item">
+      <span class="cv-date">2013.09 – 2017.06</span>
+      <span class="cv-body">
+        <span class="cv-role">B.S. in Electronic Packaging Technology</span>, <span class="cv-org">Xidian University (XDU), Xi'an, China</span> <span class="cv-note">GPA: 3.86/4.00 &middot; Rank: 1/33</span>
+      </span>
+    </li>
+  </ul>
+
+  <h2 class="section-heading">Research Interests</h2>
+  <div class="research-grid">
+    <div class="research-card">
+      <div class="research-card__title">AI Accelerators &amp; Computer Architecture</div>
+      <p class="research-card__desc">Dedicated dataflows, operator fusion, on-chip interconnects, and memory hierarchy optimization for Transformers, LLMs, and DNNs.</p>
+    </div>
+    <div class="research-card">
+      <div class="research-card__title">Digital / Analog / Mixed-Signal CIM</div>
+      <p class="research-card__desc">High-efficiency SRAM and ReRAM MAC arrays supporting ADC-free readout, charge-domain compute, and hybrid-precision architectures.</p>
+    </div>
+    <div class="research-card">
+      <div class="research-card__title">Hardware-Software Co-Design</div>
+      <p class="research-card__desc">Model compression, structured N:M sparsity, quantization, and hardware mapping for performance, energy/area efficiency, and security.</p>
+    </div>
+    <div class="research-card">
+      <div class="research-card__title">Emerging Devices &amp; Intelligent Circuits</div>
+      <p class="research-card__desc">ReRAM, 2D van der Waals heterostructures, and ion/electrolyte-gated transistors for CIM and neuromorphic computing.</p>
+    </div>
+  </div>
+
+  <h2 class="section-heading">Research Experience</h2>
+  <div class="cv-project">
+    <div class="cv-project__title">1. Reconfigurable AI Accelerators for CNNs &amp; Large Language Models</div>
+    <ul class="cv-project__points">
+      <li><strong>Contributions:</strong> Proposed local integration and <em>ConvCross</em> mapping strategies supporting convolution, dot-product, and attention operations; architected multi-core reconfigurable AI accelerators with hierarchical tile/PE/CIM arrays and local/bus/mesh interconnects to minimize data movement.</li>
+      <li><strong>Extensions:</strong> Explored Transformer algorithm-hardware co-designed CIM architectures exploiting hybrid N:M sparsity, model compression, and secure scheduling.</li>
+      <li><strong>Representative Venues:</strong> DAC 2025, ACM TODAES 2025, IEEE TCAD 2026.</li>
+    </ul>
+  </div>
+
+  <div class="cv-project">
+    <div class="cv-project__title">2. High-Performance Digital CIM Architectures for LLM Inference</div>
+    <ul class="cv-project__points">
+      <li><strong>D2CIM (IEEE CICC 2026, Oral):</strong> Decoding-oriented digital CIM macro in 28nm CMOS tailored for FlashMLA-based attention, achieving 53.3 TFLOPS/W with low latency and dramatically reduced memory traffic.</li>
+      <li><strong>FusionCIM:</strong> Operator-fusion-driven DCIM architecture reducing off-chip and on-chip data accesses for high-throughput, low-power LLM decoding.</li>
+    </ul>
+  </div>
+
+  <div class="cv-project">
+    <div class="cv-project__title">3. Energy-Efficient Mixed-Precision Computing-in-Memory Circuits</div>
+    <ul class="cv-project__points">
+      <li><strong>BSIC (IEEE TCAS-II, Highlight Paper):</strong> ADC-free SRAM-based CIM macro replacing conventional ADCs with time-encoded spiking neuron circuits and in-array digital adder trees for high-precision, flexible-bitwidth MAC.</li>
+      <li><strong>RFIMC (IEEE TVLSI):</strong> Proposed DTAC and reconfigurable JQNL-ADC interfaces to build high-efficiency reconfigurable function-in-memory macros with low conversion overhead.</li>
+      <li><strong>Charge CIM / CDCC (IEEE ASICON 2025, Best Paper Award):</strong> Charge-domain SRAM CIM macro with complement compensation design mitigating high-precision ADC/DAC bottlenecks.</li>
+    </ul>
+  </div>
+
+  <div class="cv-project">
+    <div class="cv-project__title">4. ReRAM &amp; Emerging Device-Based CIM and Neuromorphic Computing</div>
+    <ul class="cv-project__points">
+      <li><strong>Neuromorphic Devices &amp; Circuits:</strong> Designed time-encoded SNNs with electrolyte-gated synaptic transistors verifying in-situ STDP associative learning; explored 2D van der Waals heterostructure sub-fJ memory devices.</li>
+      <li><strong>ReRAM Arrays:</strong> Proposed heterogeneous-precision signed-weight 1T1R ReRAM arrays (HPSW-CIM) with constant-term circuits to boost compute density and mitigate IR-drop errors.</li>
+      <li><strong>Representative Venues:</strong> Advanced Functional Materials, IEEE ISCAS, Chip.</li>
+    </ul>
+  </div>
+
+  <h2 class="section-heading">Selected Publications &amp; Patents</h2>
+  <p class="pub-legend">* Corresponding Author, &dagger; Co-First Author &middot; <a href="/publications/">View all 24 publications &rarr;</a></p>
+  <ul class="pub-list">
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[ICML]</span> Bring Future Vision: Dynamic Computation Allocation Guided by Lightweight Feature Forecaster</div>
+      <div class="pub-authors">Chao Han, Yijuan Liang, <span class="author-me">Zihao Xuan</span>, Daokuan Wu, Wei Zhang, and Xiaoyu Shen</div>
+      <div class="pub-venue-line">ICML 2026 <span class="pub-venue-note">&middot; CCF-A Conference</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[CICC]</span> D2CIM: A 28nm 53.3 TFLOPS/W Decoding Digital CIM Macro for Efficient FlashMLA-based LLM Inference</div>
+      <div class="pub-authors">Jia Chen, <span class="author-me">Zihao Xuan</span>, Yewen Li, Zhuoya Yan, Zimu Li, Yat-Fong Yung, Yi Deng, Xiao Huo, Chi-Ying Tsui, Kwang-Ting Cheng, and Fengbin Tu</div>
+      <div class="pub-venue-line">IEEE CICC 2026 <span class="pub-venue-note">&middot; Oral, Top IC Conference</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[TCAD]</span> Towards Secure and Efficient DNN Accelerators via Hardware-Software Co-Design</div>
+      <div class="pub-authors">Wei Xuan&dagger;, <span class="author-me">Zihao Xuan&dagger;</span>, Rongliang Fu, Ning Lin, Kwunhang Wong, Zikang Yuan, Lang Feng, et al.</div>
+      <div class="pub-venue-line">IEEE TCAD 2026 <span class="pub-venue-note">&middot; CCF-A Journal</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[TCAD]</span> <a href="https://arxiv.org/abs/2611.39711" target="_blank" rel="noopener noreferrer">Efficient Scheduling Exploration for Secure DNN Accelerators</a></div>
+      <div class="pub-authors">Wei Xuan, Rongliang Fu, <span class="author-me">Zihao Xuan</span>, Libo Shen, Lang Feng, Yuzhong Jiao, Tsung-Yi Ho, and Zhongrui Wang</div>
+      <div class="pub-venue-line">IEEE TCAD 2026 <span class="pub-venue-note">&middot; CCF-A Journal</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[DAC]</span> <a href="https://ieeexplore.ieee.org/abstract/document/11133156" target="_blank" rel="noopener noreferrer">YOCO: A Hybrid In-Memory Computing Architecture with 8-bit Sub-PetaOps/W In-situ Multiply Arithmetic for Large-Scale AI</a></div>
+      <div class="pub-authors"><span class="author-me">Zihao Xuan</span>, Yuxuan Yang, Wei Xuan, Zijia Su, Song Chen, and Yi Kang*</div>
+      <div class="pub-venue-line">DAC 2025 <span class="pub-venue-note">&middot; CCF-A Conference (AR: 23%)</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[ASICON]</span> CDCC: A High-Efficiency SRAM-Based Charge-Domain Compute-in-Memory Macro with Complement Compensation Design for AI Applications</div>
+      <div class="pub-authors">Wanting Zhou, <span class="author-me">Zihao Xuan*</span>, Song Chen, and Yi Kang</div>
+      <div class="pub-venue-line">IEEE ASICON 2025 <span class="pub-venue-note">&middot; Oral, Best Paper Award</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[TCAS-II]</span> <a href="https://ieeexplore.ieee.org/document/9960777" target="_blank" rel="noopener noreferrer">A Brain-inspired ADC-free SRAM-Based In-Memory Computing Macro with High-Precision MAC for AI Application</a></div>
+      <div class="pub-authors"><span class="author-me">Zihao Xuan</span>, Chang Liu, Yue Zhang, Yuan Li, and Yi Kang*</div>
+      <div class="pub-venue-line">IEEE TCAS-II 2022 <span class="pub-venue-note">&middot; Highlight / Spotlight Paper</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[TVLSI]</span> <a href="https://ieeexplore.ieee.org/document/9795103" target="_blank" rel="noopener noreferrer">High-efficiency Data Conversion Interface for Reconfigurable Function-in-Memory Computing</a></div>
+      <div class="pub-authors"><span class="author-me">Zihao Xuan</span> and Yi Kang*</div>
+      <div class="pub-venue-line">IEEE TVLSI 2022 <span class="pub-venue-note">&middot; CCF-B Journal</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[AFM]</span> <a href="https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.202100042" target="_blank" rel="noopener noreferrer">One Transistor One Electrolyte-Gated Transistor Based Spiking Neural Network for Power-Efficient Neuromorphic Computing System</a></div>
+      <div class="pub-authors">Yue Li&dagger;, <span class="author-me">Zihao Xuan&dagger;</span>, Jikai Lu, Zhongrui Wang, Xumeng Zhang, Zuheng Wu, Yongzhou Wang, Han Xu, Chunmeng Dou, Yi Kang, Qi Liu, Hangbing Lv, and Dashan Shang*</div>
+      <div class="pub-venue-line">Advanced Functional Materials 2019 <span class="pub-venue-note">&middot; Top Journal, IF = 19.4</span></div>
+    </li>
+  </ul>
+
+  <h3 class="subsection-heading">Selected Patents</h3>
+  <ul class="patent-list">
+    <li>A Lossless Digital Computing-in-Memory Accelerator for Pipelined MLA Computation</li>
+    <li>A 1T1R-Based Synaptic Array Circuit Supporting Signed Weight Coefficients</li>
+    <li>A High-Efficiency Direct Function-Mapping Analog-to-Digital Conversion Circuit</li>
+  </ul>
+
+  <h2 class="section-heading">Honors &amp; Awards</h2>
+  <ul class="cv-list">
+    <li class="cv-item"><span class="cv-date">2025</span><span class="cv-body"><span class="cv-role">IEEE ASICON Best Paper Award</span> <span class="cv-note">Sole Corresponding Author</span></span></li>
+    <li class="cv-item"><span class="cv-date">2023 – Present</span><span class="cv-body"><span class="cv-role">Hong Kong Innovation and Technology Funding</span></span></li>
+    <li class="cv-item"><span class="cv-date">2017, 19, 21, 22</span><span class="cv-body"><span class="cv-role">First-Class Academic Scholarship</span>, <span class="cv-org">USTC</span></span></li>
+    <li class="cv-item"><span class="cv-date">2019</span><span class="cv-body"><span class="cv-role">Guanghua Scholarship</span></span></li>
+    <li class="cv-item"><span class="cv-date">2017</span><span class="cv-body"><span class="cv-role">Outstanding Graduate of Xidian University</span></span></li>
+    <li class="cv-item"><span class="cv-date">2016</span><span class="cv-body"><span class="cv-role">National Scholarship</span></span></li>
+    <li class="cv-item"><span class="cv-date">2015</span><span class="cv-body"><span class="cv-role">National Inspirational Scholarship</span></span></li>
+  </ul>
+
+  <h2 class="section-heading">Academic Service</h2>
+  <ul class="service-list">
+    <li><strong>Guest Editor:</strong> <em>Electronics</em> — Special Issue on AI Chip Architecture and Computing-in-Memory.</li>
+    <li><strong>Journal Reviewer:</strong> IEEE TCAS-I (2022, 2025), IEEE TCAS-II, IEEE TCAD (2025), IEEE TVLSI (2025), Advanced Functional Materials (2025), Advanced Science (2025), Sensors (2025).</li>
+  </ul>
+</div>
+
+<!-- ======================= CHINESE CV ======================= -->
+<div id="cv-zh" class="cv-pane" lang="zh-CN">
+  <div class="cv-header-card">
+    <div class="cv-header-card__name">宣自豪 博士</div>
+    <p class="cv-header-card__meta">
+      深圳理工大学 助理教授 &middot; 香港科技大学智能芯片与系统研发中心（HKUST ACCESS）博士后研究员<br>
+      邮箱：<a href="mailto:zihaoxuan@ust.hk">zihaoxuan@ust.hk</a> &middot; 微信：<code>ZihaoXUAN-numX</code> &middot;
+      <a href="https://scholar.google.com/citations?user=v9wNPcgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a> &middot;
+      <a href="https://orcid.org/0000-0002-4573-4556" target="_blank" rel="noopener noreferrer">ORCID</a>
+    </p>
+  </div>
+
+  <h2 class="section-heading">个人简介</h2>
+  <p>宣自豪博士，2026 年 8 月获聘深圳理工大学（SUAT）助理教授，现任香港科技大学智能芯片与系统研发中心（HKUST ACCESS）博士后研究员。2023 年于中国科学技术大学获电路与系统专业工学博士学位，师从康一教授；2017 年于西安电子科技大学获电子封装技术专业工学学士学位（专业第一）。</p>
+  <p>研究方向面向高效人工智能计算系统，聚焦神经网络算法与专用硬件的协同设计、存内计算架构、AI 加速器芯片以及新型器件驱动的智能计算电路。围绕<strong>“算法–电路–架构–芯片”</strong>的跨层优化，已在 ICML、DAC、CICC、ICCAD、ASP-DAC、ISCAS、IEEE TCAD、IEEE TCAS-II、IEEE TVLSI、ACM TODAES、Chip、AFM 等国际主流会议与期刊发表论文 20 余篇，并长期担任 IEEE Transactions 系列期刊及高影响力交叉学科期刊审稿人与国际期刊客座编辑。</p>
+
+  <h2 class="section-heading">教育与工作经历</h2>
+  <ul class="cv-list">
+    <li class="cv-item">
+      <span class="cv-date">2026.08 – 现在</span>
+      <span class="cv-body">
+        <span class="cv-role">助理教授</span>，<span class="cv-org">深圳理工大学（SUAT），中国深圳</span>
+      </span>
+    </li>
+    <li class="cv-item">
+      <span class="cv-date">2023.10 – 现在</span>
+      <span class="cv-body">
+        <span class="cv-role">博士后研究员</span>，<span class="cv-org">香港科技大学（HKUST）智能芯片与系统研发中心（ACCESS），中国香港</span>
+        <span class="cv-detail">研究方向：大语言模型推理加速器、数字存内计算架构、软硬件协同优化。</span>
+      </span>
+    </li>
+    <li class="cv-item">
+      <span class="cv-date">2017.09 – 2023.06</span>
+      <span class="cv-body">
+        <span class="cv-role">工学博士，电路与系统</span>，<span class="cv-org">中国科学技术大学（USTC）微电子学院，安徽合肥</span>
+        <span class="cv-detail">博士导师：康一教授 &middot; 学位论文：《面向边缘神经网络加速器的存内计算电路和系统研究》。</span>
+      </span>
+    </li>
+    <li class="cv-item">
+      <span class="cv-date">2013.09 – 2017.06</span>
+      <span class="cv-body">
+        <span class="cv-role">工学学士，电子封装技术</span>，<span class="cv-org">西安电子科技大学（XDU）机电工程学院，陕西西安</span> <span class="cv-note">GPA: 3.86/4.00 &middot; 专业第一（1/33）</span>
+      </span>
+    </li>
+  </ul>
+
+  <h2 class="section-heading">研究方向</h2>
+  <div class="research-grid">
+    <div class="research-card">
+      <div class="research-card__title">AI 加速器与计算机体系结构</div>
+      <p class="research-card__desc">面向 Transformer、大语言模型和深度神经网络的专用数据流、算子融合、片上互连与存储层次优化。</p>
+    </div>
+    <div class="research-card">
+      <div class="research-card__title">数字/模拟/混合信号存内计算</div>
+      <p class="research-card__desc">基于 SRAM、ReRAM 等阵列的高能效乘累加计算，支持 ADC-free 读出、电荷域计算与混合精度架构。</p>
+    </div>
+    <div class="research-card">
+      <div class="research-card__title">软硬件协同设计</div>
+      <p class="research-card__desc">结合模型压缩、结构化稀疏、量化与硬件映射优化，提升 AI 芯片性能、能效、面积效率及安全性。</p>
+    </div>
+    <div class="research-card">
+      <div class="research-card__title">新型器件与智能计算电路</div>
+      <p class="research-card__desc">探索 ReRAM、二维材料异质结、离子/电解质栅晶体管等器件在存内计算和神经形态计算中的应用。</p>
+    </div>
+  </div>
+
+  <h2 class="section-heading">研究经历</h2>
+  <div class="cv-project">
+    <div class="cv-project__title">一、面向卷积神经网络与大语言模型的可重构 AI 加速器研究</div>
+    <ul class="cv-project__points">
+      <li><strong>方法贡献：</strong>提出本地集成与 ConvCross 映射策略，支持卷积、点积和注意力操作；设计多核心可重构 AI 加速器，采用多层级 tile、PE 与存内计算阵列，并通过片上局部互连、tile 内总线互连和 tile 间 mesh 互连降低数据搬移。</li>
+      <li><strong>扩展研究：</strong>结合混合 N:M 稀疏、模型压缩与硬件映射优化，探索 Transformer 算法-硬件协同 CIM 架构，提升阵列利用率、吞吐率和能效。</li>
+      <li><strong>代表成果：</strong>发表于 DAC 2025、ACM TODAES 2025、IEEE TCAD 2026 等会议与期刊。</li>
+    </ul>
+  </div>
+
+  <div class="cv-project">
+    <div class="cv-project__title">二、面向大语言模型推理的高性能数字存内计算架构研究</div>
+    <ul class="cv-project__points">
+      <li><strong>D2CIM（IEEE CICC 2026，口头报告）：</strong>针对 MLA-based attention 的解码加速架构，在 28nm 工艺下实现 53.3 TFLOPS/W 高能效与低延迟，显著降低访存开销。</li>
+      <li><strong>FusionCIM：</strong>通过算子融合驱动 DCIM，减少片外及片内数据访问，实现高吞吐、低功耗的 LLM 推理加速，支持复杂算子融合和解码场景。</li>
+    </ul>
+  </div>
+
+  <div class="cv-project">
+    <div class="cv-project__title">三、高能效混合精度存内计算电路研究</div>
+    <ul class="cv-project__points">
+      <li><strong>BSIC（IEEE TCAS-II，Highlight Paper）：</strong>设计基于 SRAM 的 ADC-free 存内计算宏，以时间编码脉冲神经元电路替代传统 ADC 读出，并在阵列内部通过数字加法树完成部分和累加，实现灵活位宽、高并行度和高精度 MAC 运算。</li>
+      <li><strong>RFIMC（IEEE TVLSI）：</strong>提出数字-时间-模拟转换器（DTAC）和可重构联合量化非线性 ADC（JQNL-ADC），构建高性能可重构函数存内计算宏，降低数据转换误差与接口能耗。</li>
+      <li><strong>Charge CIM / CDCC（IEEE ASICON 2025，最佳论文奖）：</strong>提出电荷域存内计算机制与互补补偿设计，缓解高精度 ADC/DAC 依赖，提升模拟/混合信号 CIM 系统能效。</li>
+    </ul>
+  </div>
+
+  <div class="cv-project">
+    <div class="cv-project__title">四、基于 ReRAM 与新原理器件的存内计算和神经形态计算</div>
+    <ul class="cv-project__points">
+      <li><strong>神经形态器件与电路：</strong>基于离子/电解质栅晶体管突触器件设计时间编码脉冲神经网络，实现联想记忆学习并验证 STDP 原位训练；探索二维范德华异质结亚飞焦级存内计算器件。</li>
+      <li><strong>ReRAM 阵列设计：</strong>针对符号权重存储冗余与 IR-drop 误差，提出异构精度符号权重 1T1R 阵列架构（HPSW-CIM），提高低精度计算密度并降低线阻压降影响。</li>
+      <li><strong>代表成果：</strong>发表于 Advanced Functional Materials、IEEE ISCAS、Chip 等期刊与会议。</li>
+    </ul>
+  </div>
+
+  <h2 class="section-heading">代表性论文与主要专利</h2>
+  <p class="pub-legend">* 通讯作者，&dagger; 共同第一作者 &middot; <a href="/publications/">查看全部 24 篇完整论文列表 &rarr;</a></p>
+  <ul class="pub-list">
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[ICML]</span> Bring Future Vision: Dynamic Computation Allocation Guided by Lightweight Feature Forecaster</div>
+      <div class="pub-authors">Chao Han, Yijuan Liang, <span class="author-me">Zihao Xuan</span>, Daokuan Wu, Wei Zhang, and Xiaoyu Shen</div>
+      <div class="pub-venue-line">ICML 2026 <span class="pub-venue-note">&middot; CCF-A 会议</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[CICC]</span> D2CIM: A 28nm 53.3 TFLOPS/W Decoding Digital CIM Macro for Efficient FlashMLA-based LLM Inference</div>
+      <div class="pub-authors">Jia Chen, <span class="author-me">Zihao Xuan</span>, Yewen Li, Zhuoya Yan, Zimu Li, Yat-Fong Yung, Yi Deng, Xiao Huo, Chi-Ying Tsui, Kwang-Ting Cheng, and Fengbin Tu</div>
+      <div class="pub-venue-line">IEEE CICC 2026 <span class="pub-venue-note">&middot; 口头报告，顶级集成电路会议</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[TCAD]</span> Towards Secure and Efficient DNN Accelerators via Hardware-Software Co-Design</div>
+      <div class="pub-authors">Wei Xuan&dagger;, <span class="author-me">Zihao Xuan&dagger;</span>, Rongliang Fu, Ning Lin, Kwunhang Wong, Zikang Yuan, Lang Feng, et al.</div>
+      <div class="pub-venue-line">IEEE TCAD 2026 <span class="pub-venue-note">&middot; CCF-A 期刊</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[TCAD]</span> <a href="https://arxiv.org/abs/2611.39711" target="_blank" rel="noopener noreferrer">Efficient Scheduling Exploration for Secure DNN Accelerators</a></div>
+      <div class="pub-authors">Wei Xuan, Rongliang Fu, <span class="author-me">Zihao Xuan</span>, Libo Shen, Lang Feng, Yuzhong Jiao, Tsung-Yi Ho, and Zhongrui Wang</div>
+      <div class="pub-venue-line">IEEE TCAD 2026 <span class="pub-venue-note">&middot; CCF-A 期刊</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[DAC]</span> <a href="https://ieeexplore.ieee.org/abstract/document/11133156" target="_blank" rel="noopener noreferrer">YOCO: A Hybrid In-Memory Computing Architecture with 8-bit Sub-PetaOps/W In-situ Multiply Arithmetic for Large-Scale AI</a></div>
+      <div class="pub-authors"><span class="author-me">Zihao Xuan</span>, Yuxuan Yang, Wei Xuan, Zijia Su, Song Chen, and Yi Kang*</div>
+      <div class="pub-venue-line">DAC 2025 <span class="pub-venue-note">&middot; CCF-A 会议（录用率 23%）</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[ASICON]</span> CDCC: A High-Efficiency SRAM-Based Charge-Domain Compute-in-Memory Macro with Complement Compensation Design for AI Applications</div>
+      <div class="pub-authors">Wanting Zhou, <span class="author-me">Zihao Xuan*</span>, Song Chen, and Yi Kang</div>
+      <div class="pub-venue-line">IEEE ASICON 2025 <span class="pub-venue-note">&middot; 口头报告，最佳论文奖</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[TCAS-II]</span> <a href="https://ieeexplore.ieee.org/document/9960777" target="_blank" rel="noopener noreferrer">A Brain-inspired ADC-free SRAM-Based In-Memory Computing Macro with High-Precision MAC for AI Application</a></div>
+      <div class="pub-authors"><span class="author-me">Zihao Xuan</span>, Chang Liu, Yue Zhang, Yuan Li, and Yi Kang*</div>
+      <div class="pub-venue-line">IEEE TCAS-II 2022 <span class="pub-venue-note">&middot; Highlight / Spotlight 论文</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[TVLSI]</span> <a href="https://ieeexplore.ieee.org/document/9795103" target="_blank" rel="noopener noreferrer">High-efficiency Data Conversion Interface for Reconfigurable Function-in-Memory Computing</a></div>
+      <div class="pub-authors"><span class="author-me">Zihao Xuan</span> and Yi Kang*</div>
+      <div class="pub-venue-line">IEEE TVLSI 2022 <span class="pub-venue-note">&middot; CCF-B 期刊</span></div>
+    </li>
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[AFM]</span> <a href="https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.202100042" target="_blank" rel="noopener noreferrer">One Transistor One Electrolyte-Gated Transistor Based Spiking Neural Network for Power-Efficient Neuromorphic Computing System</a></div>
+      <div class="pub-authors">Yue Li&dagger;, <span class="author-me">Zihao Xuan&dagger;</span>, Jikai Lu, Zhongrui Wang, Xumeng Zhang, Zuheng Wu, Yongzhou Wang, Han Xu, Chunmeng Dou, Yi Kang, Qi Liu, Hangbing Lv, and Dashan Shang*</div>
+      <div class="pub-venue-line">Advanced Functional Materials 2019 <span class="pub-venue-note">&middot; 顶级期刊，IF = 19.4</span></div>
+    </li>
+  </ul>
+
+  <h3 class="subsection-heading">主要专利</h3>
+  <ul class="patent-list">
+    <li>一种计算无损的数字存内计算加速器用于流水线 MLA 计算</li>
+    <li>基于 1T1R 的可实现带符号权重系数的突触阵列电路</li>
+    <li>一种高效直接功能函数映射模数转换电路</li>
+  </ul>
+
+  <h2 class="section-heading">荣誉与奖项</h2>
+  <ul class="cv-list">
+    <li class="cv-item"><span class="cv-date">2025</span><span class="cv-body"><span class="cv-role">IEEE ASICON 最佳论文奖</span> <span class="cv-note">唯一通讯作者</span></span></li>
+    <li class="cv-item"><span class="cv-date">2023 – 现在</span><span class="cv-body"><span class="cv-role">香港创新及科技基金资助</span></span></li>
+    <li class="cv-item"><span class="cv-date">2017, 19, 21, 22</span><span class="cv-body"><span class="cv-role">中国科学技术大学一等学业奖学金</span></span></li>
+    <li class="cv-item"><span class="cv-date">2019</span><span class="cv-body"><span class="cv-role">光华奖学金</span></span></li>
+    <li class="cv-item"><span class="cv-date">2017</span><span class="cv-body"><span class="cv-role">西安电子科技大学优秀毕业生</span></span></li>
+    <li class="cv-item"><span class="cv-date">2016</span><span class="cv-body"><span class="cv-role">国家奖学金</span></span></li>
+    <li class="cv-item"><span class="cv-date">2015</span><span class="cv-body"><span class="cv-role">国家励志奖学金</span></span></li>
+  </ul>
+
+  <h2 class="section-heading">学术服务</h2>
+  <ul class="service-list">
+    <li><strong>期刊客座编辑：</strong>担任国际期刊 <em>Electronics</em> 专题特刊客座编辑，负责 AI 芯片架构与存内计算方向稿件审理。</li>
+    <li><strong>IEEE Transactions 系列审稿人：</strong>IEEE TCAS-I (2022, 2025)、IEEE TCAD (2025)、IEEE TVLSI (2025)、IEEE TCAS-II 等。</li>
+    <li><strong>高影响力交叉学科与器件期刊审稿人：</strong>Advanced Functional Materials (2025)、Advanced Science (2025)、Sensors (2025) 等。</li>
+  </ul>
+</div>
+
+<script>
+  function setCvLang(lang) {
+    var isZh = (lang === 'zh');
+    document.getElementById('cv-en').classList.toggle('is-active', !isZh);
+    document.getElementById('cv-zh').classList.toggle('is-active', isZh);
+    document.getElementById('btn-cv-en').classList.toggle('is-active', !isZh);
+    document.getElementById('btn-cv-zh').classList.toggle('is-active', isZh);
+    document.getElementById('btn-cv-en').setAttribute('aria-selected', String(!isZh));
+    document.getElementById('btn-cv-zh').setAttribute('aria-selected', String(isZh));
+    document.getElementById('cv-page-title').textContent = isZh ? '个人简历 (CV)' : 'Curriculum Vitae';
+    document.getElementById('cv-print-label').textContent = isZh ? '打印 / 导出 PDF' : 'Print / PDF';
+    try {
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState(null, '', '#' + (isZh ? 'zh' : 'en'));
+      }
+      localStorage.setItem('zihaoxuan_cv_lang', isZh ? 'zh' : 'en');
+    } catch (e) {}
+  }
+
+  (function () {
+    var hash = (window.location.hash || '').replace('#', '').toLowerCase();
+    if (hash === 'zh' || hash === 'en') {
+      setCvLang(hash);
+      return;
+    }
+    try {
+      var saved = localStorage.getItem('zihaoxuan_cv_lang');
+      if (saved === 'zh' || saved === 'en') {
+        setCvLang(saved);
+      }
+    } catch (e) {}
+  })();
+</script>
