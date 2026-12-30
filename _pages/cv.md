@@ -87,6 +87,43 @@ author_profile: true
     </div>
   </div>
 
+  <h2 class="section-heading">Engineering &amp; Chip Tape-Out Projects</h2>
+  <div class="cv-project">
+    <div class="cv-project__header">
+      <div class="cv-project__title">Operator Fusion-Driven CIM Architecture &amp; Agile Hardware Development</div>
+      <span class="cv-project__date">2025 – Present</span>
+    </div>
+    <ul class="cv-project__points">
+      <li><strong>Operator Analysis:</strong> Developed a module to deconstruct computation graphs and extract data dependencies for CIM operator fusion and scheduling.</li>
+      <li><strong>Reconfigurable DCIM:</strong> Designed a dynamic Digital-CIM architecture with programmable interconnects enabling real-time adaptation across Conv, GEMM, and non-linear operators.</li>
+      <li><strong>DCIM Compiler Tool:</strong> Built an automated generator producing optimized DCIM macro circuits and physical layouts tailored to design specifications.</li>
+    </ul>
+  </div>
+
+  <div class="cv-project">
+    <div class="cv-project__header">
+      <div class="cv-project__title">High Energy-Efficiency SRAM-Based Digital CIM Accelerator Chip Design</div>
+      <span class="cv-project__date">2024 – 2025</span>
+    </div>
+    <ul class="cv-project__points">
+      <li><strong>Digital CIM Circuit &amp; Verification:</strong> Designed SRAM Digital-CIM macros, performed full-custom layout drawing and post-layout simulations (Post-Sim) for timing and functional sign-off.</li>
+      <li><strong>Architecture &amp; RTL:</strong> Conducted end-to-end AI accelerator architecture design and Verilog/SystemVerilog RTL development with a workload-balanced pipelined attention dataflow.</li>
+      <li><strong>Tape-Out &amp; Silicon Validation:</strong> Completed chip tape-out and lab silicon testing, achieving <strong>30.4 TOPS/W</strong> peak energy efficiency and <strong>0.9 TOPS/mm&sup2;</strong> compute density.</li>
+    </ul>
+  </div>
+
+  <div class="cv-project">
+    <div class="cv-project__header">
+      <div class="cv-project__title">LLM Inference Accelerator SoC Development</div>
+      <span class="cv-project__date">2023 – 2024</span>
+    </div>
+    <ul class="cv-project__points">
+      <li><strong>Architecture Modeling:</strong> Developed SystemC/C++ cycle-accurate simulators to evaluate system bottlenecks and quantify SRAM and bandwidth requirements at Llama-8B scale.</li>
+      <li><strong>Operator Optimization:</strong> Re-architected the Softmax unit with Online Softmax to cut memory access and designed high-throughput INT8 Tensor Cores.</li>
+      <li><strong>RTL &amp; PPA:</strong> Implemented and refactored critical compute modules in Verilog/SystemVerilog targeting timing closure and area/power trade-offs.</li>
+    </ul>
+  </div>
+
   <h2 class="section-heading">Research Experience</h2>
   <div class="cv-project">
     <div class="cv-project__title">1. Reconfigurable AI Accelerators for CNNs &amp; Large Language Models</div>
@@ -191,6 +228,26 @@ author_profile: true
     <li class="cv-item"><span class="cv-date">2015</span><span class="cv-body"><span class="cv-role">National Inspirational Scholarship</span></span></li>
   </ul>
 
+  <h2 class="section-heading">Technical Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-card__label">Architecture Modeling</div>
+      <p class="skill-card__items">SystemC, C++, Python (cycle-accurate simulation &amp; roofline analysis)</p>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card__label">IC &amp; Circuit Design</div>
+      <p class="skill-card__items">Verilog / SystemVerilog, Cadence Virtuoso, VCS, Verdi, DC Synthesis, Full-Custom Layout &amp; Post-Sim</p>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card__label">AI Algorithms &amp; Frameworks</div>
+      <p class="skill-card__items">Python, PyTorch, Hugging Face</p>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card__label">Core Research Domains</div>
+      <p class="skill-card__items">CIM / PIM Architecture, LLM &amp; DNN Accelerators, Hardware-Software Co-Design</p>
+    </div>
+  </div>
+
   <h2 class="section-heading">Academic Service</h2>
   <ul class="service-list">
     <li><strong>Guest Editor:</strong> <em>Electronics</em> — Special Issue on AI Chip Architecture and Computing-in-Memory.</li>
@@ -263,6 +320,43 @@ author_profile: true
       <div class="research-card__title">新型器件与智能计算电路</div>
       <p class="research-card__desc">探索 ReRAM、二维材料异质结、离子/电解质栅晶体管等器件在存内计算和神经形态计算中的应用。</p>
     </div>
+  </div>
+
+  <h2 class="section-heading">重点芯片与工程项目</h2>
+  <div class="cv-project">
+    <div class="cv-project__header">
+      <div class="cv-project__title">算子融合驱动的存内计算架构与敏捷硬件开发</div>
+      <span class="cv-project__date">2025 – 现在</span>
+    </div>
+    <ul class="cv-project__points">
+      <li><strong>算子分析：</strong>开发计算图拆解与数据依赖提取模块，面向存内计算优化算子融合与调度策略。</li>
+      <li><strong>可重构 DCIM：</strong>设计具备可编程片上互连的动态数字存内计算架构，实时适配 Conv、GEMM 及非线性算子。</li>
+      <li><strong>DCIM 自动化编译器：</strong>构建敏捷硬件生成工具，可根据目标需求自动生成优化的 DCIM 宏电路与物理版图。</li>
+    </ul>
+  </div>
+
+  <div class="cv-project">
+    <div class="cv-project__header">
+      <div class="cv-project__title">高能效 SRAM 数字存内计算加速器芯片设计与流片</div>
+      <span class="cv-project__date">2024 – 2025</span>
+    </div>
+    <ul class="cv-project__points">
+      <li><strong>数字存内电路与验证：</strong>完成 SRAM 数字存内计算宏电路设计、全定制版图绘制及后仿验证（Post-Sim），确保时序与功能正确性。</li>
+      <li><strong>架构与 RTL 开发：</strong>主导端到端 AI 加速器架构与高性能 Verilog/SystemVerilog RTL 实现，并提出负载均衡的流水线注意力数据流。</li>
+      <li><strong>流片与硅片测试：</strong>成功完成芯片流片与实验室硅片实测验证，实现 <strong>30.4 TOPS/W</strong> 峰值能效与 <strong>0.9 TOPS/mm&sup2;</strong> 算力密度。</li>
+    </ul>
+  </div>
+
+  <div class="cv-project">
+    <div class="cv-project__header">
+      <div class="cv-project__title">大语言模型推理加速器 SoC 研发</div>
+      <span class="cv-project__date">2023 – 2024</span>
+    </div>
+    <ul class="cv-project__points">
+      <li><strong>体系结构建模与评估：</strong>开发 SystemC/C++ 周期精确仿真器，评估系统瓶颈并量化 Llama-8B 规模下的片上 SRAM 与带宽需求。</li>
+      <li><strong>算子与核心优化：</strong>基于 Online Softmax 重构 Softmax 单元以降低访存开销，设计高吞吐 INT8 Tensor Core。</li>
+      <li><strong>RTL 与 PPA 收敛：</strong>使用 Verilog/SystemVerilog 实现并重构关键计算模块，完成时序收敛与面积/功耗 PPA 权衡优化。</li>
+    </ul>
   </div>
 
   <h2 class="section-heading">研究经历</h2>
@@ -368,6 +462,26 @@ author_profile: true
     <li class="cv-item"><span class="cv-date">2016</span><span class="cv-body"><span class="cv-role">国家奖学金</span></span></li>
     <li class="cv-item"><span class="cv-date">2015</span><span class="cv-body"><span class="cv-role">国家励志奖学金</span></span></li>
   </ul>
+
+  <h2 class="section-heading">专业技能</h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-card__label">体系结构建模</div>
+      <p class="skill-card__items">SystemC、C++、Python（周期精确仿真与性能瓶颈分析）</p>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card__label">芯片与电路设计</div>
+      <p class="skill-card__items">Verilog / SystemVerilog、Cadence Virtuoso、VCS、Verdi、DC 综合、全定制版图与后仿验证</p>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card__label">算法与框架</div>
+      <p class="skill-card__items">Python、PyTorch、Hugging Face</p>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card__label">核心研究领域</div>
+      <p class="skill-card__items">CIM / PIM 存内计算架构、LLM 与 DNN 加速器、软硬件协同设计</p>
+    </div>
+  </div>
 
   <h2 class="section-heading">学术服务</h2>
   <ul class="service-list">

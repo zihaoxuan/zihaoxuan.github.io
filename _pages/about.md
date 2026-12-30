@@ -153,6 +153,65 @@ redirect_from:
   </li>
 </ul>
 
+<h2 id="projects" class="section-heading">
+  <span class="lang-en">Selected Engineering &amp; Tape-Out Projects</span>
+  <span class="lang-zh">重点芯片与工程项目</span>
+</h2>
+
+<div class="cv-project">
+  <div class="cv-project__header">
+    <div class="cv-project__title">
+      <span class="lang-en">Operator Fusion-Driven CIM Architecture &amp; Agile Hardware Development</span>
+      <span class="lang-zh">算子融合驱动的存内计算架构与敏捷硬件开发</span>
+    </div>
+    <span class="cv-project__date">2025 – Present</span>
+  </div>
+  <ul class="cv-project__points lang-en">
+    <li>Built a computation-graph decomposition and dependency-analysis module to optimize operator fusion and scheduling for CIM.</li>
+    <li>Architected a reconfigurable Digital-CIM array with programmable interconnects adapting in real time to Conv, GEMM, and non-linear operators, paired with an automated DCIM circuit &amp; layout compiler.</li>
+  </ul>
+  <ul class="cv-project__points lang-zh">
+    <li>开发计算图拆解与数据依赖分析模块，实现面向存内计算的算子融合与调度优化。</li>
+    <li>设计具备可编程互连的动态可重构数字存内计算（DCIM）架构，实时适配 Conv、GEMM 与非线性算子，并开发按需自动生成优化电路与版图的 DCIM 编译器工具。</li>
+  </ul>
+</div>
+
+<div class="cv-project">
+  <div class="cv-project__header">
+    <div class="cv-project__title">
+      <span class="lang-en">High Energy-Efficiency SRAM-Based Digital CIM Accelerator Chip Tape-Out</span>
+      <span class="lang-zh">高能效 SRAM 数字存内计算加速器芯片设计与流片</span>
+    </div>
+    <span class="cv-project__date">2024 – 2025</span>
+  </div>
+  <ul class="cv-project__points lang-en">
+    <li>Designed SRAM Digital-CIM circuits with full-custom layout and post-layout simulations (Post-Sim), end-to-end Verilog/SystemVerilog RTL, and a workload-balanced pipelined attention dataflow.</li>
+    <li>Completed silicon tape-out and lab bring-up validation, achieving <strong>30.4 TOPS/W</strong> peak energy efficiency and <strong>0.9 TOPS/mm&sup2;</strong> compute density.</li>
+  </ul>
+  <ul class="cv-project__points lang-zh">
+    <li>完成数字存内计算宏电路设计、全定制版图绘制与后仿验证（Post-Sim），主导端到端 Verilog/SystemVerilog RTL 开发与负载均衡流水线注意力数据流设计。</li>
+    <li>顺利完成芯片流片与实验室实测验证，峰值能效达 <strong>30.4 TOPS/W</strong>，算力密度达 <strong>0.9 TOPS/mm&sup2;</strong>。</li>
+  </ul>
+</div>
+
+<div class="cv-project">
+  <div class="cv-project__header">
+    <div class="cv-project__title">
+      <span class="lang-en">LLM Inference Accelerator SoC Development</span>
+      <span class="lang-zh">大语言模型推理加速器 SoC 研发</span>
+    </div>
+    <span class="cv-project__date">2023 – 2024</span>
+  </div>
+  <ul class="cv-project__points lang-en">
+    <li>Built SystemC/C++ cycle-accurate simulators to profile bottlenecks and quantify SRAM and bandwidth requirements at <strong>Llama-8B</strong> scale.</li>
+    <li>Re-architected Softmax with Online Softmax to reduce memory traffic, designed INT8 Tensor Cores, and closed RTL timing and area/power PPA targets.</li>
+  </ul>
+  <ul class="cv-project__points lang-zh">
+    <li>构建 SystemC/C++ 周期精确仿真器，量化评估 <strong>Llama-8B</strong> 规模下的系统瓶颈、片上 SRAM 容量与带宽需求。</li>
+    <li>基于 Online Softmax 重构 Softmax 单元以降低访存开销，设计高吞吐 INT8 Tensor Core，并在 Verilog/SystemVerilog 中完成关键计算模块的时序收敛与 PPA 权衡优化。</li>
+  </ul>
+</div>
+
 <h2 id="education" class="section-heading">
   <span class="lang-en">Education &amp; Experience</span>
   <span class="lang-zh">教育与工作经历</span>

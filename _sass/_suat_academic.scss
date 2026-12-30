@@ -1222,12 +1222,69 @@ html[data-lang="zh"] .lang-en {
   }
 }
 
+.cv-project__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 0.45rem;
+}
+
 .cv-project__title {
   font-size: 0.96rem;
   font-weight: 700;
   color: var(--suat-purple-deep);
   margin: 0 0 0.45rem 0;
   line-height: 1.4;
+}
+
+.cv-project__header .cv-project__title {
+  margin-bottom: 0;
+}
+
+.cv-project__date {
+  font-family: $monospace;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--suat-purple);
+  background: var(--suat-purple-soft);
+  border: 1px solid rgba(115, 32, 124, 0.2);
+  border-radius: 5px;
+  padding: 0.08rem 0.48rem;
+  white-space: nowrap;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.65rem;
+  margin-top: 0.4rem;
+
+  @include breakpoint($small) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.skill-card {
+  padding: 0.72rem 0.9rem;
+  background: var(--suat-canvas);
+  border: 1px solid var(--suat-border);
+  border-radius: 8px;
+}
+
+.skill-card__label {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--suat-purple-deep);
+  margin-bottom: 0.2rem;
+}
+
+.skill-card__items {
+  font-size: 0.86rem;
+  color: var(--suat-text);
+  line-height: 1.55;
+  margin: 0;
 }
 
 .cv-project__points {
