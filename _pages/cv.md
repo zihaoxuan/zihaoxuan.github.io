@@ -23,7 +23,7 @@ author_profile: true
   <div class="cv-header-card">
     <div class="cv-header-card__name">Zihao Xuan, Ph.D.</div>
     <p class="cv-header-card__meta">
-      Assistant Professor, Shenzhen University of Advanced Technology (SUAT) &middot; Postdoctoral Fellow, HKUST ACCESS<br>
+      Postdoctoral Fellow, HKUST ACCESS &middot; Incoming Assistant Professor, Shenzhen University of Advanced Technology (SUAT, joining Mar 2027)<br>
       Email: <a href="mailto:zihaoxuan@ust.hk">zihaoxuan@ust.hk</a> &middot;
       <a href="https://scholar.google.com/citations?user=v9wNPcgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a> &middot;
       <a href="https://orcid.org/0000-0002-4573-4556" target="_blank" rel="noopener noreferrer">ORCID</a> &middot;
@@ -32,19 +32,19 @@ author_profile: true
   </div>
 
   <h2 class="section-heading">Biography</h2>
-  <p>Dr. Zihao Xuan is an Assistant Professor at Shenzhen University of Advanced Technology (SUAT, appointed Aug 2026) and a Postdoctoral Fellow at the AI Chip Center for Emerging Smart Systems (ACCESS), The Hong Kong University of Science and Technology (HKUST), working with Dr. Xiao Huo and Prof. Fengbin Tu. He received his Ph.D. in Circuits and Systems from the University of Science and Technology of China (USTC) in 2023 under the supervision of Prof. Yi Kang, and his B.S. in Electronic Packaging Technology from Xidian University (XDU) in 2017 (Rank 1/33).</p>
+  <p>Dr. Zihao Xuan is currently a Postdoctoral Fellow at the AI Chip Center for Emerging Smart Systems (ACCESS), The Hong Kong University of Science and Technology (HKUST), working with Dr. Xiao Huo and Prof. Fengbin Tu, and will join Shenzhen University of Advanced Technology (SUAT) as an Assistant Professor in March 2027. He received his Ph.D. in Circuits and Systems from the University of Science and Technology of China (USTC) in 2023 under the supervision of Prof. Yi Kang, and his B.S. in Electronic Packaging Technology from Xidian University (XDU) in 2017 (Rank 1/33).</p>
   <p>His research focuses on efficient AI computing systems through cross-layer <strong>Algorithm&ndash;Circuit&ndash;Architecture&ndash;Chip</strong> co-optimization, covering neural network hardware accelerators, computing-in-memory (CIM) macros, and emerging device-driven intelligent circuits. He has published over 20 papers at leading conferences and journals including ICML, DAC, CICC, ICCAD, ASP-DAC, ISCAS, IEEE TCAD, IEEE TCAS-II, IEEE TVLSI, ACM TODAES, Chip, and Advanced Functional Materials, and serves as a Guest Editor for <em>Electronics</em> and regular reviewer for IEEE Transactions and top interdisciplinary journals.</p>
 
   <h2 class="section-heading">Education &amp; Academic Appointments</h2>
   <ul class="cv-list">
     <li class="cv-item">
-      <span class="cv-date">2026.08 – Present</span>
+      <span class="cv-date">2027.03 (Incoming)</span>
       <span class="cv-body">
         <span class="cv-role">Assistant Professor</span>, <span class="cv-org">Shenzhen University of Advanced Technology (SUAT), Shenzhen, China</span>
       </span>
     </li>
     <li class="cv-item">
-      <span class="cv-date">2023.10 – Present</span>
+      <span class="cv-date">2023.10 – 2027.03</span>
       <span class="cv-body">
         <span class="cv-role">Postdoctoral Fellow</span>, <span class="cv-org">AI Chip Center for Emerging Smart Systems (ACCESS), HKUST, Hong Kong</span>
         <span class="cv-detail">Focus: LLM inference accelerators, digital CIM architectures, hardware-software co-design.</span>
@@ -208,7 +208,7 @@ author_profile: true
   <div class="cv-header-card">
     <div class="cv-header-card__name">宣自豪 博士</div>
     <p class="cv-header-card__meta">
-      深圳理工大学 助理教授 &middot; 香港科技大学智能芯片与系统研发中心（HKUST ACCESS）博士后研究员<br>
+      香港科技大学智能芯片与系统研发中心（HKUST ACCESS）博士后研究员 &middot; 深圳理工大学（SUAT）候任助理教授（2027年3月入职）<br>
       邮箱：<a href="mailto:zihaoxuan@ust.hk">zihaoxuan@ust.hk</a> &middot; 微信：<code>ZihaoXUAN-numX</code> &middot;
       <a href="https://scholar.google.com/citations?user=v9wNPcgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a> &middot;
       <a href="https://orcid.org/0000-0002-4573-4556" target="_blank" rel="noopener noreferrer">ORCID</a>
@@ -216,19 +216,19 @@ author_profile: true
   </div>
 
   <h2 class="section-heading">个人简介</h2>
-  <p>宣自豪博士，2026 年 8 月获聘深圳理工大学（SUAT）助理教授，现任香港科技大学智能芯片与系统研发中心（HKUST ACCESS）博士后研究员。2023 年于中国科学技术大学获电路与系统专业工学博士学位，师从康一教授；2017 年于西安电子科技大学获电子封装技术专业工学学士学位（专业第一）。</p>
+  <p>宣自豪博士，现任香港科技大学智能芯片与系统研发中心（HKUST ACCESS）博士后研究员，将于 2027 年 3 月加入深圳理工大学（SUAT）任助理教授。2023 年于中国科学技术大学获电路与系统专业工学博士学位，师从康一教授；2017 年于西安电子科技大学获电子封装技术专业工学学士学位（专业第一）。</p>
   <p>研究方向面向高效人工智能计算系统，聚焦神经网络算法与专用硬件的协同设计、存内计算架构、AI 加速器芯片以及新型器件驱动的智能计算电路。围绕<strong>“算法–电路–架构–芯片”</strong>的跨层优化，已在 ICML、DAC、CICC、ICCAD、ASP-DAC、ISCAS、IEEE TCAD、IEEE TCAS-II、IEEE TVLSI、ACM TODAES、Chip、AFM 等国际主流会议与期刊发表论文 20 余篇，并长期担任 IEEE Transactions 系列期刊及高影响力交叉学科期刊审稿人与国际期刊客座编辑。</p>
 
   <h2 class="section-heading">教育与工作经历</h2>
   <ul class="cv-list">
     <li class="cv-item">
-      <span class="cv-date">2026.08 – 现在</span>
+      <span class="cv-date">2027.03 起（即将入职）</span>
       <span class="cv-body">
         <span class="cv-role">助理教授</span>，<span class="cv-org">深圳理工大学（SUAT），中国深圳</span>
       </span>
     </li>
     <li class="cv-item">
-      <span class="cv-date">2023.10 – 现在</span>
+      <span class="cv-date">2023.10 – 2027.03</span>
       <span class="cv-body">
         <span class="cv-role">博士后研究员</span>，<span class="cv-org">香港科技大学（HKUST）智能芯片与系统研发中心（ACCESS），中国香港</span>
         <span class="cv-detail">研究方向：大语言模型推理加速器、数字存内计算架构、软硬件协同优化。</span>
