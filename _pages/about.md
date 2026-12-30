@@ -24,10 +24,10 @@ redirect_from:
     <a class="scholar-pill" href="https://scholar.google.com/citations?user=v9wNPcgAAAAJ" target="_blank" rel="noopener noreferrer"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
     <a class="scholar-pill" href="https://orcid.org/0000-0002-4573-4556" target="_blank" rel="noopener noreferrer"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a>
     <a class="scholar-badge-img" href="https://scholar.google.com/citations?user=v9wNPcgAAAAJ" target="_blank" rel="noopener noreferrer">
-      <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FZihaoXuan%2Fzihaoxuan.github.io%2Fmain%2Fgoogle-scholar-stats%2Fgs_data_shieldsio.json&logo=googlescholar&labelColor=f6f1f8&color=73207c&style=flat&label=Citations" alt="Google Scholar Citations">
+      <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FZihaoXuan%2Fzihaoxuan.github.io%2Fgoogle-scholar-stats%2Fgs_data_shieldsio.json&logo=googlescholar&labelColor=f6f1f8&color=73207c&style=flat&label=Citations" alt="Google Scholar Citations">
     </a>
     <span class="scholar-badge-img">
-      <img src="https://komarev.com/ghpvc/?username=zihaoxuan-homepage&label=Page%20Views&color=73207c&style=flat" alt="Visitor Count">
+      <img src="https://visitor-badge.laobi.icu/badge?page_id=zihaoxuan.github.io&left_color=%2353145b&right_color=%2373207c&left_text=Visitors" alt="Visitor Count">
     </span>
   </div>
 </div>
