@@ -126,52 +126,52 @@ author_profile: true
   <p class="pub-legend">* Corresponding Author, &dagger; Co-First Author &middot; <a href="/publications/">View all 26 publications &rarr;</a></p>
   <ul class="pub-list">
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[ASP-DAC]</span> AutoIsing: An Automated Compiler for Programmable Ising Machine</div>
+      <div class="pub-title"><span class="pub-abbr">[ASP-DAC'27]</span> AutoIsing: An Automated Compiler for Programmable Ising Machine</div>
       <div class="pub-authors">Yi Deng&dagger;, <span class="author-me">Zihao Xuan&dagger;</span>, Ning Lin, Kwunhang Wong, Han Wang, and Zhongrui Wang</div>
       <div class="pub-venue-line">ASP-DAC 2027</div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[ICML]</span> Bring Future Vision: Dynamic Computation Allocation Guided by Lightweight Feature Forecaster</div>
+      <div class="pub-title"><span class="pub-abbr">[ICML'26]</span> Bring Future Vision: Dynamic Computation Allocation Guided by Lightweight Feature Forecaster</div>
       <div class="pub-authors">Chao Han, Yijuan Liang, <span class="author-me">Zihao Xuan</span>, Daokuan Wu, Wei Zhang, and Xiaoyu Shen</div>
       <div class="pub-venue-line">ICML 2026 <span class="pub-venue-note">&middot; CCF-A Conference</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[CICC]</span> D2CIM: A 28nm 53.3 TFLOPS/W Decoding Digital CIM Macro for Efficient FlashMLA-based LLM Inference</div>
+      <div class="pub-title"><span class="pub-abbr">[CICC'26]</span> D2CIM: A 28nm 53.3 TFLOPS/W Decoding Digital CIM Macro for Efficient FlashMLA-based LLM Inference</div>
       <div class="pub-authors">Jia Chen, <span class="author-me">Zihao Xuan</span>, Yewen Li, Zhuoya Yan, Zimu Li, Yat-Fong Yung, Yi Deng, Xiao Huo, Chi-Ying Tsui, Kwang-Ting Cheng, and Fengbin Tu</div>
       <div class="pub-venue-line">IEEE CICC 2026 <span class="pub-venue-note">&middot; Oral, Top IC Conference</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[TCAD]</span> Towards Secure and Efficient DNN Accelerators via Hardware-Software Co-Design</div>
+      <div class="pub-title"><span class="pub-abbr">[TCAD'26]</span> Towards Secure and Efficient DNN Accelerators via Hardware-Software Co-Design</div>
       <div class="pub-authors">Wei Xuan&dagger;, <span class="author-me">Zihao Xuan&dagger;</span>, Rongliang Fu, Ning Lin, Kwunhang Wong, Zikang Yuan, Lang Feng, et al.</div>
       <div class="pub-venue-line">IEEE TCAD 2026 <span class="pub-venue-note">&middot; CCF-A Journal</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[TCAD]</span> <a href="https://arxiv.org/abs/2611.39711" target="_blank" rel="noopener noreferrer">Efficient Scheduling Exploration for Secure DNN Accelerators</a></div>
+      <div class="pub-title"><span class="pub-abbr">[TCAD'26]</span> <a href="https://arxiv.org/abs/2611.39711" target="_blank" rel="noopener noreferrer">Efficient Scheduling Exploration for Secure DNN Accelerators</a></div>
       <div class="pub-authors">Wei Xuan, Rongliang Fu, <span class="author-me">Zihao Xuan</span>, Libo Shen, Lang Feng, Yuzhong Jiao, Tsung-Yi Ho, and Zhongrui Wang</div>
       <div class="pub-venue-line">IEEE TCAD 2026 <span class="pub-venue-note">&middot; CCF-A Journal</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[DAC]</span> <a href="https://ieeexplore.ieee.org/abstract/document/11133156" target="_blank" rel="noopener noreferrer">YOCO: A Hybrid In-Memory Computing Architecture with 8-bit Sub-PetaOps/W In-situ Multiply Arithmetic for Large-Scale AI</a></div>
+      <div class="pub-title"><span class="pub-abbr">[DAC'25]</span> <a href="https://ieeexplore.ieee.org/abstract/document/11133156" target="_blank" rel="noopener noreferrer">YOCO: A Hybrid In-Memory Computing Architecture with 8-bit Sub-PetaOps/W In-situ Multiply Arithmetic for Large-Scale AI</a></div>
       <div class="pub-authors"><span class="author-me">Zihao Xuan</span>, Yuxuan Yang, Wei Xuan, Zijia Su, Song Chen, and Yi Kang*</div>
       <div class="pub-venue-line">DAC 2025 <span class="pub-venue-note">&middot; CCF-A Conference (AR: 23%)</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[ASICON]</span> CDCC: A High-Efficiency SRAM-Based Charge-Domain Compute-in-Memory Macro with Complement Compensation Design for AI Applications</div>
+      <div class="pub-title"><span class="pub-abbr">[ASICON'25]</span> CDCC: A High-Efficiency SRAM-Based Charge-Domain Compute-in-Memory Macro with Complement Compensation Design for AI Applications</div>
       <div class="pub-authors">Wanting Zhou, <span class="author-me">Zihao Xuan*</span>, Song Chen, and Yi Kang</div>
       <div class="pub-venue-line">IEEE ASICON 2025 <span class="pub-venue-note">&middot; Oral, Best Paper Award</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[TCAS-II]</span> <a href="https://ieeexplore.ieee.org/document/9960777" target="_blank" rel="noopener noreferrer">A Brain-inspired ADC-free SRAM-Based In-Memory Computing Macro with High-Precision MAC for AI Application</a></div>
+      <div class="pub-title"><span class="pub-abbr">[TCAS-II'22]</span> <a href="https://ieeexplore.ieee.org/document/9960777" target="_blank" rel="noopener noreferrer">A Brain-inspired ADC-free SRAM-Based In-Memory Computing Macro with High-Precision MAC for AI Application</a></div>
       <div class="pub-authors"><span class="author-me">Zihao Xuan</span>, Chang Liu, Yue Zhang, Yuan Li, and Yi Kang*</div>
       <div class="pub-venue-line">IEEE TCAS-II 2022 <span class="pub-venue-note">&middot; Highlight / Spotlight Paper</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[TVLSI]</span> <a href="https://ieeexplore.ieee.org/document/9795103" target="_blank" rel="noopener noreferrer">High-efficiency Data Conversion Interface for Reconfigurable Function-in-Memory Computing</a></div>
+      <div class="pub-title"><span class="pub-abbr">[TVLSI'22]</span> <a href="https://ieeexplore.ieee.org/document/9795103" target="_blank" rel="noopener noreferrer">High-efficiency Data Conversion Interface for Reconfigurable Function-in-Memory Computing</a></div>
       <div class="pub-authors"><span class="author-me">Zihao Xuan</span> and Yi Kang*</div>
       <div class="pub-venue-line">IEEE TVLSI 2022 <span class="pub-venue-note">&middot; CCF-B Journal</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[AFM]</span> <a href="https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.202100042" target="_blank" rel="noopener noreferrer">One Transistor One Electrolyte-Gated Transistor Based Spiking Neural Network for Power-Efficient Neuromorphic Computing System</a></div>
+      <div class="pub-title"><span class="pub-abbr">[AFM'19]</span> <a href="https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.202100042" target="_blank" rel="noopener noreferrer">One Transistor One Electrolyte-Gated Transistor Based Spiking Neural Network for Power-Efficient Neuromorphic Computing System</a></div>
       <div class="pub-authors">Yue Li&dagger;, <span class="author-me">Zihao Xuan&dagger;</span>, Jikai Lu, Zhongrui Wang, Xumeng Zhang, Zuheng Wu, Yongzhou Wang, Han Xu, Chunmeng Dou, Yi Kang, Qi Liu, Hangbing Lv, and Dashan Shang*</div>
       <div class="pub-venue-line">Advanced Functional Materials 2019 <span class="pub-venue-note">&middot; Top Journal, IF = 19.4</span></div>
     </li>
@@ -309,52 +309,52 @@ author_profile: true
   <p class="pub-legend">* 通讯作者，&dagger; 共同第一作者 &middot; <a href="/publications/">查看全部 26 篇完整论文列表 &rarr;</a></p>
   <ul class="pub-list">
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[ASP-DAC]</span> AutoIsing: An Automated Compiler for Programmable Ising Machine</div>
+      <div class="pub-title"><span class="pub-abbr">[ASP-DAC'27]</span> AutoIsing: An Automated Compiler for Programmable Ising Machine</div>
       <div class="pub-authors">Yi Deng&dagger;, <span class="author-me">Zihao Xuan&dagger;</span>, Ning Lin, Kwunhang Wong, Han Wang, and Zhongrui Wang</div>
       <div class="pub-venue-line">ASP-DAC 2027</div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[ICML]</span> Bring Future Vision: Dynamic Computation Allocation Guided by Lightweight Feature Forecaster</div>
+      <div class="pub-title"><span class="pub-abbr">[ICML'26]</span> Bring Future Vision: Dynamic Computation Allocation Guided by Lightweight Feature Forecaster</div>
       <div class="pub-authors">Chao Han, Yijuan Liang, <span class="author-me">Zihao Xuan</span>, Daokuan Wu, Wei Zhang, and Xiaoyu Shen</div>
       <div class="pub-venue-line">ICML 2026 <span class="pub-venue-note">&middot; CCF-A 会议</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[CICC]</span> D2CIM: A 28nm 53.3 TFLOPS/W Decoding Digital CIM Macro for Efficient FlashMLA-based LLM Inference</div>
+      <div class="pub-title"><span class="pub-abbr">[CICC'26]</span> D2CIM: A 28nm 53.3 TFLOPS/W Decoding Digital CIM Macro for Efficient FlashMLA-based LLM Inference</div>
       <div class="pub-authors">Jia Chen, <span class="author-me">Zihao Xuan</span>, Yewen Li, Zhuoya Yan, Zimu Li, Yat-Fong Yung, Yi Deng, Xiao Huo, Chi-Ying Tsui, Kwang-Ting Cheng, and Fengbin Tu</div>
       <div class="pub-venue-line">IEEE CICC 2026 <span class="pub-venue-note">&middot; 口头报告，顶级集成电路会议</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[TCAD]</span> Towards Secure and Efficient DNN Accelerators via Hardware-Software Co-Design</div>
+      <div class="pub-title"><span class="pub-abbr">[TCAD'26]</span> Towards Secure and Efficient DNN Accelerators via Hardware-Software Co-Design</div>
       <div class="pub-authors">Wei Xuan&dagger;, <span class="author-me">Zihao Xuan&dagger;</span>, Rongliang Fu, Ning Lin, Kwunhang Wong, Zikang Yuan, Lang Feng, et al.</div>
       <div class="pub-venue-line">IEEE TCAD 2026 <span class="pub-venue-note">&middot; CCF-A 期刊</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[TCAD]</span> <a href="https://arxiv.org/abs/2611.39711" target="_blank" rel="noopener noreferrer">Efficient Scheduling Exploration for Secure DNN Accelerators</a></div>
+      <div class="pub-title"><span class="pub-abbr">[TCAD'26]</span> <a href="https://arxiv.org/abs/2611.39711" target="_blank" rel="noopener noreferrer">Efficient Scheduling Exploration for Secure DNN Accelerators</a></div>
       <div class="pub-authors">Wei Xuan, Rongliang Fu, <span class="author-me">Zihao Xuan</span>, Libo Shen, Lang Feng, Yuzhong Jiao, Tsung-Yi Ho, and Zhongrui Wang</div>
       <div class="pub-venue-line">IEEE TCAD 2026 <span class="pub-venue-note">&middot; CCF-A 期刊</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[DAC]</span> <a href="https://ieeexplore.ieee.org/abstract/document/11133156" target="_blank" rel="noopener noreferrer">YOCO: A Hybrid In-Memory Computing Architecture with 8-bit Sub-PetaOps/W In-situ Multiply Arithmetic for Large-Scale AI</a></div>
+      <div class="pub-title"><span class="pub-abbr">[DAC'25]</span> <a href="https://ieeexplore.ieee.org/abstract/document/11133156" target="_blank" rel="noopener noreferrer">YOCO: A Hybrid In-Memory Computing Architecture with 8-bit Sub-PetaOps/W In-situ Multiply Arithmetic for Large-Scale AI</a></div>
       <div class="pub-authors"><span class="author-me">Zihao Xuan</span>, Yuxuan Yang, Wei Xuan, Zijia Su, Song Chen, and Yi Kang*</div>
       <div class="pub-venue-line">DAC 2025 <span class="pub-venue-note">&middot; CCF-A 会议（录用率 23%）</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[ASICON]</span> CDCC: A High-Efficiency SRAM-Based Charge-Domain Compute-in-Memory Macro with Complement Compensation Design for AI Applications</div>
+      <div class="pub-title"><span class="pub-abbr">[ASICON'25]</span> CDCC: A High-Efficiency SRAM-Based Charge-Domain Compute-in-Memory Macro with Complement Compensation Design for AI Applications</div>
       <div class="pub-authors">Wanting Zhou, <span class="author-me">Zihao Xuan*</span>, Song Chen, and Yi Kang</div>
       <div class="pub-venue-line">IEEE ASICON 2025 <span class="pub-venue-note">&middot; 口头报告，最佳论文奖</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[TCAS-II]</span> <a href="https://ieeexplore.ieee.org/document/9960777" target="_blank" rel="noopener noreferrer">A Brain-inspired ADC-free SRAM-Based In-Memory Computing Macro with High-Precision MAC for AI Application</a></div>
+      <div class="pub-title"><span class="pub-abbr">[TCAS-II'22]</span> <a href="https://ieeexplore.ieee.org/document/9960777" target="_blank" rel="noopener noreferrer">A Brain-inspired ADC-free SRAM-Based In-Memory Computing Macro with High-Precision MAC for AI Application</a></div>
       <div class="pub-authors"><span class="author-me">Zihao Xuan</span>, Chang Liu, Yue Zhang, Yuan Li, and Yi Kang*</div>
       <div class="pub-venue-line">IEEE TCAS-II 2022 <span class="pub-venue-note">&middot; Highlight / Spotlight 论文</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[TVLSI]</span> <a href="https://ieeexplore.ieee.org/document/9795103" target="_blank" rel="noopener noreferrer">High-efficiency Data Conversion Interface for Reconfigurable Function-in-Memory Computing</a></div>
+      <div class="pub-title"><span class="pub-abbr">[TVLSI'22]</span> <a href="https://ieeexplore.ieee.org/document/9795103" target="_blank" rel="noopener noreferrer">High-efficiency Data Conversion Interface for Reconfigurable Function-in-Memory Computing</a></div>
       <div class="pub-authors"><span class="author-me">Zihao Xuan</span> and Yi Kang*</div>
       <div class="pub-venue-line">IEEE TVLSI 2022 <span class="pub-venue-note">&middot; CCF-B 期刊</span></div>
     </li>
     <li class="pub-item">
-      <div class="pub-title"><span class="pub-abbr">[AFM]</span> <a href="https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.202100042" target="_blank" rel="noopener noreferrer">One Transistor One Electrolyte-Gated Transistor Based Spiking Neural Network for Power-Efficient Neuromorphic Computing System</a></div>
+      <div class="pub-title"><span class="pub-abbr">[AFM'19]</span> <a href="https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.202100042" target="_blank" rel="noopener noreferrer">One Transistor One Electrolyte-Gated Transistor Based Spiking Neural Network for Power-Efficient Neuromorphic Computing System</a></div>
       <div class="pub-authors">Yue Li&dagger;, <span class="author-me">Zihao Xuan&dagger;</span>, Jikai Lu, Zhongrui Wang, Xumeng Zhang, Zuheng Wu, Yongzhou Wang, Han Xu, Chunmeng Dou, Yi Kang, Qi Liu, Hangbing Lv, and Dashan Shang*</div>
       <div class="pub-venue-line">Advanced Functional Materials 2019 <span class="pub-venue-note">&middot; 顶级期刊，IF = 19.4</span></div>
     </li>
