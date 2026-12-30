@@ -609,8 +609,8 @@ a {
 .research-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0.75rem;
-  margin: 1rem 0 1.2rem 0;
+  gap: 1rem;
+  margin: 1.15rem 0 1.35rem 0;
 
   @include breakpoint($small) {
     grid-template-columns: repeat(2, 1fr);
@@ -623,21 +623,62 @@ a {
   border: 1px solid var(--suat-border);
   border-left: 3px solid var(--suat-purple);
   border-radius: 0 8px 8px 0;
+
+  &--illustrated {
+    padding: 0;
+    background: #ffffff;
+    border: 1px solid var(--suat-border);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 14px rgba(83, 20, 91, 0.05);
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      border-color: rgba(115, 32, 124, 0.36);
+      box-shadow: 0 10px 26px rgba(83, 20, 91, 0.12);
+
+      .research-card__media img {
+        transform: scale(1.045);
+      }
+    }
+  }
+}
+
+.research-card__media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #1e0926;
+  border-bottom: 2px solid var(--suat-purple);
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.42s ease;
+  }
+}
+
+.research-card__body {
+  padding: 0.85rem 1rem 0.95rem;
 }
 
 .research-card__title {
-  font-size: 0.89rem;
+  font-size: 0.92rem;
   font-weight: 700;
   color: var(--suat-purple-deep);
-  margin: 0 0 0.25rem 0;
+  margin: 0 0 0.3rem 0;
   line-height: 1.35;
 }
 
 .research-card__desc {
-  font-size: 0.84rem;
+  font-size: 0.835rem;
   color: var(--suat-muted);
   margin: 0;
-  line-height: 1.55;
+  line-height: 1.56;
 }
 
 .collab-callout {

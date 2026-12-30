@@ -33,21 +33,41 @@ I am currently a Postdoctoral Fellow at the [AI Chip Center for Emerging Smart S
 My research targets efficient AI computing systems through cross-layer **Algorithm–Circuit–Architecture–Chip** co-optimization, spanning neural network hardware accelerators, computing-in-memory (CIM) macros, and emerging device-driven intelligent circuits. I have published over 20 papers in leading international conferences and journals including ICML, DAC, CICC, ICCAD, ASP-DAC, ISCAS, IEEE TCAD, IEEE TCAS-II, IEEE TVLSI, ACM TODAES, Chip, and Advanced Functional Materials. See the [Publications](/publications/) page for the full list.
 
 <div class="research-grid">
-  <div class="research-card">
-    <div class="research-card__title">AI Accelerators &amp; Computer Architecture</div>
-    <p class="research-card__desc">Specialized dataflows, operator fusion, on-chip interconnects, and memory hierarchy optimization for Transformers, LLMs, and DNNs.</p>
+  <div class="research-card research-card--illustrated">
+    <div class="research-card__media">
+      <img src="{{ '/images/research_ai_arch.jpg' | relative_url }}" alt="AI Accelerators and Computer Architecture" loading="lazy">
+    </div>
+    <div class="research-card__body">
+      <div class="research-card__title">AI Accelerators &amp; Computer Architecture</div>
+      <p class="research-card__desc">Specialized dataflows, operator fusion, on-chip interconnects, and memory hierarchy optimization for Transformers, LLMs, and DNNs.</p>
+    </div>
   </div>
-  <div class="research-card">
-    <div class="research-card__title">Digital / Analog / Mixed-Signal CIM</div>
-    <p class="research-card__desc">Energy-efficient SRAM and ReRAM MAC macros featuring ADC-free readout, charge-domain compute, and hybrid-precision architectures.</p>
+  <div class="research-card research-card--illustrated">
+    <div class="research-card__media">
+      <img src="{{ '/images/research_cim.jpg' | relative_url }}" alt="Digital, Analog, and Mixed-Signal Computing-in-Memory" loading="lazy">
+    </div>
+    <div class="research-card__body">
+      <div class="research-card__title">Digital / Analog / Mixed-Signal CIM</div>
+      <p class="research-card__desc">Energy-efficient SRAM and ReRAM MAC macros featuring ADC-free readout, charge-domain compute, and hybrid-precision architectures.</p>
+    </div>
   </div>
-  <div class="research-card">
-    <div class="research-card__title">Hardware-Software Co-Design</div>
-    <p class="research-card__desc">Model compression, structured N:M sparsity, quantization, and hardware mapping for performance, energy efficiency, and security.</p>
+  <div class="research-card research-card--illustrated">
+    <div class="research-card__media">
+      <img src="{{ '/images/research_codesign.jpg' | relative_url }}" alt="Hardware-Software Co-Design" loading="lazy">
+    </div>
+    <div class="research-card__body">
+      <div class="research-card__title">Hardware-Software Co-Design</div>
+      <p class="research-card__desc">Model compression, structured N:M sparsity, quantization, and hardware mapping for performance, energy efficiency, and security.</p>
+    </div>
   </div>
-  <div class="research-card">
-    <div class="research-card__title">Emerging Devices &amp; Neuromorphic Circuits</div>
-    <p class="research-card__desc">ReRAM, 2D van der Waals heterostructures, and ion/electrolyte-gated transistors for in-memory and neuromorphic computing.</p>
+  <div class="research-card research-card--illustrated">
+    <div class="research-card__media">
+      <img src="{{ '/images/research_devices.jpg' | relative_url }}" alt="Emerging Devices and Neuromorphic Circuits" loading="lazy">
+    </div>
+    <div class="research-card__body">
+      <div class="research-card__title">Emerging Devices &amp; Neuromorphic Circuits</div>
+      <p class="research-card__desc">ReRAM, 2D van der Waals heterostructures, and ion/electrolyte-gated transistors for in-memory and neuromorphic computing.</p>
+    </div>
   </div>
 </div>
 
