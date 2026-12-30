@@ -76,7 +76,7 @@ My research targets efficient AI computing systems through cross-layer **Algorit
   </li>
   <li class="news-item">
     <span class="news-date">2026.04</span>
-    <span class="news-text">Two papers accepted by <strong>IEEE TCAD 2026</strong>. <span class="badge-highlight">CCF-A</span></span>
+    <span class="news-text">Three papers accepted by <strong>IEEE TCAD 2026</strong>. <span class="badge-highlight">CCF-A</span></span>
   </li>
   <li class="news-item">
     <span class="news-date">2026.04</span>
@@ -106,6 +106,12 @@ My research targets efficient AI computing systems through cross-layer **Algorit
     <div class="pub-title"><span class="pub-abbr">[CICC]</span> D2CIM: A 28nm 53.3 TFLOPS/W Decoding Digital CIM Macro for Efficient FlashMLA-based LLM Inference</div>
     <div class="pub-authors">Jia Chen, <span class="author-me">Zihao Xuan</span>, Yewen Li, Zhuoya Yan, Zimu Li, Yat-Fong Yung, Yi Deng, Xiao Huo, Chi-Ying Tsui, Kwang-Ting Cheng, and Fengbin Tu</div>
     <div class="pub-venue-line">IEEE CICC 2026 <span class="pub-venue-note">&middot; Oral Presentation, Top IC Conference</span></div>
+  </li>
+
+  <li class="pub-item">
+    <div class="pub-title"><span class="pub-abbr">[TCAD]</span> <a href="https://arxiv.org/abs/2611.39711" target="_blank" rel="noopener noreferrer">Efficient Scheduling Exploration for Secure DNN Accelerators</a></div>
+    <div class="pub-authors">Wei Xuan, Rongliang Fu, <span class="author-me">Zihao Xuan</span>, Libo Shen, Lang Feng, Yuzhong Jiao, Tsung-Yi Ho, and Zhongrui Wang</div>
+    <div class="pub-venue-line">IEEE TCAD 2026 <span class="pub-venue-note">&middot; CCF-A Journal</span></div>
   </li>
 
   <li class="pub-item">
