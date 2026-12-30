@@ -97,12 +97,6 @@ My research targets efficient AI computing systems through cross-layer **Algorit
 <h3 class="subsection-heading">Work Experience</h3>
 <ul class="cv-list">
   <li class="cv-item">
-    <span class="cv-date">2027.03 (Incoming)</span>
-    <span class="cv-body">
-      <span class="cv-role">Assistant Professor</span>, <span class="cv-org">Shenzhen University of Advanced Technology (SUAT), Shenzhen, China</span>
-    </span>
-  </li>
-  <li class="cv-item">
     <span class="cv-date">2023.10 – 2027.03</span>
     <span class="cv-body">
       <span class="cv-role">Postdoctoral Fellow</span>, <span class="cv-org">AI Chip Center for Emerging Smart Systems (ACCESS), HKUST, Hong Kong</span>
