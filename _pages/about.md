@@ -98,6 +98,7 @@ My research targets efficient AI computing systems through cross-layer **Algorit
 <ul class="pub-list">
   <li class="pub-item">
     <div class="pub-title"><span class="pub-abbr">[ICML]</span> Bring Future Vision: Dynamic Computation Allocation Guided by Lightweight Feature Forecaster</div>
+    <div class="pub-authors">Chao Han, Yijuan Liang, <span class="author-me">Zihao Xuan</span>, Daokuan Wu, Wei Zhang, and Xiaoyu Shen</div>
     <div class="pub-venue-line">ICML 2026 <span class="pub-venue-note">&middot; CCF-A Conference (Regular Paper)</span></div>
   </li>
 
@@ -157,6 +158,7 @@ My research targets efficient AI computing systems through cross-layer **Algorit
 
   <li class="pub-item">
     <div class="pub-title"><span class="pub-abbr">[DAC-WiP]</span> AiDAC: A Low-Cost In-Memory Computing Architecture with All-Analog Multi-Bit Compute and Interconnect</div>
+    <div class="pub-authors"><span class="author-me">Zihao Xuan</span>, Song Chen, and Yi Kang*</div>
     <div class="pub-venue-line">DAC 2024 <span class="pub-venue-note">&middot; Work-in-Progress Poster Session</span></div>
   </li>
 
