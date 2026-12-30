@@ -112,18 +112,18 @@ redirect_from:
 
 <ul class="news-list">
   <li class="news-item">
+    <span class="news-date">2026.09</span>
+    <span class="news-text lang-en">One collaborative paper (<em>AutoIsing</em>) accepted by <strong>ASP-DAC 2027</strong>. Congrats, Yi Deng!</span>
+    <span class="news-text lang-zh">一篇合作论文（<em>AutoIsing</em>）被 <strong>ASP-DAC 2027</strong> 录用，祝贺 Yi Deng！</span>
+  </li>
+  <li class="news-item">
     <span class="news-date">2026.08</span>
     <span class="news-text lang-en">Received an <strong>Assistant Professor</strong> offer from <a href="https://www.suat-sz.edu.cn/" target="_blank" rel="noopener noreferrer"><strong>Shenzhen University of Advanced Technology (SUAT)</strong></a>, and will join SUAT in March 2027! <span class="badge-highlight">Incoming Faculty</span></span>
     <span class="news-text lang-zh">获得<a href="https://www.suat-sz.edu.cn/" target="_blank" rel="noopener noreferrer"><strong>深圳理工大学（SUAT）</strong></a><strong>助理教授</strong>职位，将于 2027 年 3 月正式加入！ <span class="badge-highlight">即将入职</span></span>
   </li>
   <li class="news-item">
-    <span class="news-date">2026</span>
-    <span class="news-text lang-en">One collaborative paper accepted by <strong>ASP-DAC 2027</strong>. Congrats, Yi Deng!</span>
-    <span class="news-text lang-zh">一篇合作论文（<em>AutoIsing</em>）被 <strong>ASP-DAC 2027</strong> 录用，祝贺 Yi Deng！</span>
-  </li>
-  <li class="news-item">
-    <span class="news-date">2026</span>
-    <span class="news-text lang-en">One collaborative paper accepted by <strong>ICCAD 2026</strong>. Congrats, Hegan Chen!</span>
+    <span class="news-date">2026.07</span>
+    <span class="news-text lang-en">One collaborative paper (<em>HFSCIM</em>) accepted by <strong>ICCAD 2026</strong>. Congrats, Hegan Chen!</span>
     <span class="news-text lang-zh">一篇合作论文（<em>HFSCIM</em>）被 <strong>ICCAD 2026</strong> 录用，祝贺 Hegan Chen！</span>
   </li>
   <li class="news-item">
