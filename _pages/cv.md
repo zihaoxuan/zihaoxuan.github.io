@@ -11,10 +11,15 @@ author_profile: true
     <span class="lang-zh">个人简历</span>
   </h1>
   <div class="cv-toolbar__controls">
+    <a class="cv-download-btn" href="{{ '/files/Zihao_Xuan_CV_ZH.pdf' | relative_url }}" download="Zihao_Xuan_CV_ZH.pdf">
+      <i class="fas fa-file-pdf" aria-hidden="true"></i>
+      <span class="lang-en">Download CV (PDF, ZH)</span>
+      <span class="lang-zh">下载学术简历 (PDF)</span>
+    </a>
     <button type="button" class="cv-print-btn" onclick="window.print()">
       <i class="fas fa-print" aria-hidden="true"></i>
-      <span class="lang-en">Print / PDF</span>
-      <span class="lang-zh">打印 / 导出 PDF</span>
+      <span class="lang-en">Print Page</span>
+      <span class="lang-zh">打印当前页</span>
     </button>
   </div>
 </div>
@@ -126,43 +131,47 @@ author_profile: true
 
   <h2 class="section-heading">Research Experience</h2>
   <div class="cv-project">
-    <div class="cv-project__title">1. Reconfigurable AI Accelerators for CNNs &amp; Large Language Models</div>
+    <div class="cv-project__title">1. Reconfigurable AI Accelerator Architectures for DNNs &amp; Transformers</div>
     <ul class="cv-project__points">
-      <li><strong>Contributions:</strong> Proposed local integration and <em>ConvCross</em> mapping strategies supporting convolution, dot-product, and attention operations; architected multi-core reconfigurable AI accelerators with hierarchical tile/PE/CIM arrays and local/bus/mesh interconnects to minimize data movement.</li>
-      <li><strong>Extensions:</strong> Explored Transformer algorithm-hardware co-designed CIM architectures exploiting hybrid N:M sparsity, model compression, and secure scheduling.</li>
-      <li><strong>Representative Venues:</strong> DAC 2025, ACM TODAES 2025, IEEE TCAD 2026.</li>
+      <li><strong>Contributions:</strong> Proposed local integration, <em>ConvCross</em> mapping, and hybrid in-memory computing (<strong>YOCO</strong>) supporting convolution, dot-product, and attention; architected multi-core reconfigurable accelerators with hierarchical tile/PE/CIM arrays and local/bus/mesh interconnects to minimize data movement.</li>
+      <li><strong>Co-Design Extensions:</strong> Explored hybrid N:M structured sparsity (<strong>HNM-CIM</strong>) and hardware-software co-designed secure scheduling (<strong>SeDA</strong>) to jointly boost utilization, efficiency, and security.</li>
+      <li><strong>Representative Venues:</strong> DAC 2025 (2 papers), ACM TODAES 2025, IEEE TCAD 2026 (2 papers).</li>
     </ul>
   </div>
 
   <div class="cv-project">
-    <div class="cv-project__title">2. High-Performance Digital CIM Architectures for LLM Inference</div>
+    <div class="cv-project__title">2. Novel LLM Architectures, Dynamic Sparsity Compression &amp; Digital CIM Accelerators</div>
     <ul class="cv-project__points">
-      <li><strong>D2CIM (IEEE CICC 2026, Oral):</strong> Decoding-oriented digital CIM macro in 28nm CMOS tailored for FlashMLA-based attention, achieving 53.3 TFLOPS/W with low latency and dramatically reduced memory traffic.</li>
-      <li><strong>FusionCIM:</strong> Operator-fusion-driven DCIM architecture reducing off-chip and on-chip data accesses for high-throughput, low-power LLM decoding.</li>
+      <li><strong>Novel LLM Architecture &amp; Dynamic Sparsity (Algorithm Level):</strong> Explored novel strong-lottery-ticket LLM architectures in <strong>RandomLLM</strong> (<strong>ICLR</strong>), replacing per-projection independent random weights with slices from a frozen low-rank shared random pool paired with projection-specific multivalued masks—cutting randomness budgets by ~10<sup>5</sup>&times; at 3B scale while accelerating GPU prefill, decode, and training via mask packing and threshold caching; proposed a look-ahead dynamic sparsity and token-level computation allocation framework guided by a Lightweight Feature Forecaster (<strong>ICML 2026</strong>) to avoid myopic greedy routing loss.</li>
+      <li><strong>LLM Digital CIM Accelerators (Hardware Level):</strong> Architected <strong>D2CIM</strong> (<strong>IEEE CICC 2026</strong>, Oral), a 28nm digital CIM macro tailored for FlashMLA attention decoding achieving <strong>53.3 TFLOPS/W</strong>; proposed operator-fusion-driven <strong>FusionCIM</strong> to cut off-chip and on-chip traffic for high-throughput, low-power LLM decoding.</li>
     </ul>
   </div>
 
   <div class="cv-project">
-    <div class="cv-project__title">3. Energy-Efficient Mixed-Precision Computing-in-Memory Circuits</div>
+    <div class="cv-project__title">3. Energy-Efficient Mixed-Precision &amp; Charge-Domain CIM Macro Circuits</div>
     <ul class="cv-project__points">
       <li><strong>BSIC (IEEE TCAS-II, Highlight Paper):</strong> ADC-free SRAM-based CIM macro replacing conventional ADCs with time-encoded spiking neuron circuits and in-array digital adder trees for high-precision, flexible-bitwidth MAC.</li>
       <li><strong>RFIMC (IEEE TVLSI):</strong> Proposed DTAC and reconfigurable JQNL-ADC interfaces to build high-efficiency reconfigurable function-in-memory macros with low conversion overhead.</li>
-      <li><strong>Charge CIM / CDCC (IEEE ASICON 2025, Best Paper Award):</strong> Charge-domain SRAM CIM macro with complement compensation design mitigating high-precision ADC/DAC bottlenecks.</li>
+      <li><strong>CDCC / Charge CIM (IEEE ASICON 2025, Best Paper Award):</strong> Charge-domain SRAM CIM macro with complement compensation design mitigating high-precision ADC/DAC bottlenecks.</li>
     </ul>
   </div>
 
   <div class="cv-project">
-    <div class="cv-project__title">4. ReRAM &amp; Emerging Device-Based CIM and Neuromorphic Computing</div>
+    <div class="cv-project__title">4. Emerging Non-Volatile Memory &amp; Novel Device-Driven CIM and Neuromorphic Computing</div>
     <ul class="cv-project__points">
-      <li><strong>Neuromorphic Devices &amp; Circuits:</strong> Designed time-encoded SNNs with electrolyte-gated synaptic transistors verifying in-situ STDP associative learning; explored 2D van der Waals heterostructure sub-fJ memory devices.</li>
-      <li><strong>ReRAM Arrays:</strong> Proposed heterogeneous-precision signed-weight 1T1R ReRAM arrays (HPSW-CIM) with constant-term circuits to boost compute density and mitigate IR-drop errors.</li>
-      <li><strong>Representative Venues:</strong> Advanced Functional Materials, IEEE ISCAS, Chip.</li>
+      <li><strong>ReRAM &amp; Hybrid Non-Volatile CIM:</strong> Proposed heterogeneous-precision signed-weight 1T1R ReRAM arrays (<strong>HPSW-CIM</strong>, IEEE ISCAS 2022) suppressing IR-drop; architected hybrid FeFET-SRAM CIM (<strong>HFSCIM</strong>, ICCAD 2026) for continuous-time inference and online RL; built an automated compiler for programmable Ising machines (<strong>AutoIsing</strong>, ASP-DAC 2027).</li>
+      <li><strong>Emerging Synaptic &amp; 2D Devices:</strong> Designed time-encoded SNNs with electrolyte-gated transistors verifying in-situ STDP learning and explored sub-fJ 2D van der Waals heterostructure memory devices (<em>AFM</em>, <em>Chip</em>, IEEE EDL).</li>
     </ul>
   </div>
 
   <h2 class="section-heading">Selected Publications &amp; Patents</h2>
   <p class="pub-legend">First-Author, Corresponding-Author (*), and Co-First-Author (&dagger;) Papers &middot; <a href="/publications/">View all 26 publications &rarr;</a></p>
   <ul class="pub-list">
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[ICLR'27]</span> RandomLLM: How Little Randomness Does a Strong Lottery Ticket Need?</div>
+      <div class="pub-authors"><span class="author-me">Zihao Xuan</span>, Chao Han, and Yewen Li*</div>
+      <div class="pub-venue-line">ICLR 2027 <span class="pub-venue-note">&middot; CCF-A Conference, Accepted</span></div>
+    </li>
     <li class="pub-item">
       <div class="pub-title"><span class="pub-abbr">[DAC'25]</span> <a href="https://ieeexplore.ieee.org/abstract/document/11133156" target="_blank" rel="noopener noreferrer">YOCO: A Hybrid In-Memory Computing Architecture with 8-bit Sub-PetaOps/W In-situ Multiply Arithmetic for Large-Scale AI</a></div>
       <div class="pub-authors"><span class="author-me">Zihao Xuan</span>, Yuxuan Yang, Wei Xuan, Zijia Su, Song Chen, and Yi Kang*</div>
@@ -244,7 +253,7 @@ author_profile: true
     </div>
     <div class="skill-card">
       <div class="skill-card__label">Core Research Domains</div>
-      <p class="skill-card__items">CIM / PIM Architecture, LLM &amp; DNN Accelerators, Hardware-Software Co-Design</p>
+      <p class="skill-card__items">Novel LLM Architectures, Model Compression &amp; Dynamic Sparsity Algorithms, CIM / PIM Architecture, LLM &amp; DNN Accelerators, Hardware-Software Co-Design</p>
     </div>
   </div>
 
@@ -361,43 +370,47 @@ author_profile: true
 
   <h2 class="section-heading">研究经历</h2>
   <div class="cv-project">
-    <div class="cv-project__title">一、面向卷积神经网络与大语言模型的可重构 AI 加速器研究</div>
+    <div class="cv-project__title">一、面向深度神经网络与 Transformer 的可重构 AI 加速器架构</div>
     <ul class="cv-project__points">
-      <li><strong>方法贡献：</strong>提出本地集成与 ConvCross 映射策略，支持卷积、点积和注意力操作；设计多核心可重构 AI 加速器，采用多层级 tile、PE 与存内计算阵列，并通过片上局部互连、tile 内总线互连和 tile 间 mesh 互连降低数据搬移。</li>
-      <li><strong>扩展研究：</strong>结合混合 N:M 稀疏、模型压缩与硬件映射优化，探索 Transformer 算法-硬件协同 CIM 架构，提升阵列利用率、吞吐率和能效。</li>
-      <li><strong>代表成果：</strong>发表于 DAC 2025、ACM TODAES 2025、IEEE TCAD 2026 等会议与期刊。</li>
+      <li><strong>核心方法：</strong>提出本地集成、<em>ConvCross</em> 映射策略及混合存内计算架构（<strong>YOCO</strong>），统一支持卷积、点积与注意力算子；设计多层级 Tile/PE/CIM 可重构多核加速器，通过局部、Tile 内总线与 Tile 间 Mesh 三级互连降低数据搬移。</li>
+      <li><strong>协同扩展：</strong>结合混合 N:M 结构化稀疏（<strong>HNM-CIM</strong>）与软硬件协同安全调度（<strong>SeDA</strong>），全面提升阵列利用率、吞吐能效与安全性。</li>
+      <li><strong>代表成果：</strong>发表于 DAC 2025（2 篇）、ACM TODAES 2025、IEEE TCAD 2026（2 篇）等国际顶会与期刊。</li>
     </ul>
   </div>
 
   <div class="cv-project">
-    <div class="cv-project__title">二、面向大语言模型推理的高性能数字存内计算架构研究</div>
+    <div class="cv-project__title">二、面向大语言模型的新型架构、动态稀疏压缩与数字存内计算</div>
     <ul class="cv-project__points">
-      <li><strong>D2CIM（IEEE CICC 2026，口头报告）：</strong>针对 MLA-based attention 的解码加速架构，在 28nm 工艺下实现 53.3 TFLOPS/W 高能效与低延迟，显著降低访存开销。</li>
-      <li><strong>FusionCIM：</strong>通过算子融合驱动 DCIM，减少片外及片内数据访问，实现高吞吐、低功耗的 LLM 推理加速，支持复杂算子融合和解码场景。</li>
+      <li><strong>新型大模型架构与动态稀疏压缩（算法层）：</strong>面向强彩票假说探索新型大模型架构 <strong>RandomLLM</strong>（<strong>ICLR</strong>），以冻结低秩共享随机权重池替代各层独立随机权重，并结合投影专属多值掩码学习，在 3B 模型上将随机性开销降低约 10<sup>5</sup> 倍，配合掩码打包与阈值缓存加速 GPU 预填充、解码与训练；针对 Token 级动态稀疏推理中传统贪心路由易造成不可逆信息损失的问题，提出基于轻量级特征预测器（LFF）的前瞻性动态计算分配框架（<strong>ICML 2026</strong>），显著削减冗余计算开销。</li>
+      <li><strong>大模型推理数字存内架构（硬件层）：</strong>面向 FlashMLA 注意力解码设计 28nm 数字存内计算宏 <strong>D2CIM</strong>（<strong>IEEE CICC 2026</strong>，口头报告），实现 <strong>53.3 TFLOPS/W</strong> 高能效与低延迟；提出算子融合驱动的 <strong>FusionCIM</strong> 架构，有效减少片内外数据搬移，支撑高吞吐低功耗 LLM 解码加速。</li>
     </ul>
   </div>
 
   <div class="cv-project">
-    <div class="cv-project__title">三、高能效混合精度存内计算电路研究</div>
+    <div class="cv-project__title">三、高能效混合精度与模拟/电荷域存内计算宏电路</div>
     <ul class="cv-project__points">
-      <li><strong>BSIC（IEEE TCAS-II，Highlight Paper）：</strong>设计基于 SRAM 的 ADC-free 存内计算宏，以时间编码脉冲神经元电路替代传统 ADC 读出，并在阵列内部通过数字加法树完成部分和累加，实现灵活位宽、高并行度和高精度 MAC 运算。</li>
-      <li><strong>RFIMC（IEEE TVLSI）：</strong>提出数字-时间-模拟转换器（DTAC）和可重构联合量化非线性 ADC（JQNL-ADC），构建高性能可重构函数存内计算宏，降低数据转换误差与接口能耗。</li>
-      <li><strong>Charge CIM / CDCC（IEEE ASICON 2025，最佳论文奖）：</strong>提出电荷域存内计算机制与互补补偿设计，缓解高精度 ADC/DAC 依赖，提升模拟/混合信号 CIM 系统能效。</li>
+      <li><strong>BSIC（IEEE TCAS-II，Highlight Paper）：</strong>设计基于 SRAM 的 ADC-free 存内计算宏，以时间编码脉冲神经元电路替代传统 ADC，并在阵列内部采用数字加法树累加，实现灵活位宽与高精度 MAC。</li>
+      <li><strong>RFIMC（IEEE TVLSI）：</strong>提出 DTAC 与可重构联合量化非线性 ADC（JQNL-ADC），大幅降低数据转换误差与接口能耗。</li>
+      <li><strong>CDCC / Charge CIM（IEEE ASICON 2025，最佳论文奖）：</strong>提出互补补偿电荷域存内计算宏，有效缓解高精度 ADC/DAC 依赖，提升模拟/混合信号 CIM 系统能效。</li>
     </ul>
   </div>
 
   <div class="cv-project">
-    <div class="cv-project__title">四、基于 ReRAM 与新原理器件的存内计算和神经形态计算</div>
+    <div class="cv-project__title">四、基于新型非易失存储器与前沿器件的存内及神经形态计算</div>
     <ul class="cv-project__points">
-      <li><strong>神经形态器件与电路：</strong>基于离子/电解质栅晶体管突触器件设计时间编码脉冲神经网络，实现联想记忆学习并验证 STDP 原位训练；探索二维范德华异质结亚飞焦级存内计算器件。</li>
-      <li><strong>ReRAM 阵列设计：</strong>针对符号权重存储冗余与 IR-drop 误差，提出异构精度符号权重 1T1R 阵列架构（HPSW-CIM），提高低精度计算密度并降低线阻压降影响。</li>
-      <li><strong>代表成果：</strong>发表于 Advanced Functional Materials、IEEE ISCAS、Chip 等期刊与会议。</li>
+      <li><strong>阻变/铁电与混合存内架构：</strong>提出异构精度符号权重 1T1R ReRAM 阵列（<strong>HPSW-CIM</strong>，IEEE ISCAS 2022）抑制 IR-drop 误差；构建 FeFET-SRAM 混合存内计算架构（<strong>HFSCIM</strong>，ICCAD 2026）支持连续时间推理与在线强化学习；面向可编程伊辛机开发自动编译器（<strong>AutoIsing</strong>，ASP-DAC 2027）。</li>
+      <li><strong>新型突触与二维存储器件：</strong>基于离子/电解质栅晶体管设计时间编码脉冲神经网络验证 STDP 原位学习，并探索二维范德华异质结亚飞焦级存内计算器件（<em>AFM</em>、<em>Chip</em>、IEEE EDL）。</li>
     </ul>
   </div>
 
   <h2 class="section-heading">代表性论文与主要专利</h2>
   <p class="pub-legend">按第一作者、通讯作者（*）、共同第一作者（&dagger;）排序 &middot; <a href="/publications/">查看全部 26 篇完整论文列表 &rarr;</a></p>
   <ul class="pub-list">
+    <li class="pub-item">
+      <div class="pub-title"><span class="pub-abbr">[ICLR'27]</span> RandomLLM: How Little Randomness Does a Strong Lottery Ticket Need?</div>
+      <div class="pub-authors"><span class="author-me">Zihao Xuan</span>, Chao Han, and Yewen Li*</div>
+      <div class="pub-venue-line">ICLR 2027 <span class="pub-venue-note">&middot; CCF-A 会议，已录用</span></div>
+    </li>
     <li class="pub-item">
       <div class="pub-title"><span class="pub-abbr">[DAC'25]</span> <a href="https://ieeexplore.ieee.org/abstract/document/11133156" target="_blank" rel="noopener noreferrer">YOCO: A Hybrid In-Memory Computing Architecture with 8-bit Sub-PetaOps/W In-situ Multiply Arithmetic for Large-Scale AI</a></div>
       <div class="pub-authors"><span class="author-me">Zihao Xuan</span>, Yuxuan Yang, Wei Xuan, Zijia Su, Song Chen, and Yi Kang*</div>
@@ -479,7 +492,7 @@ author_profile: true
     </div>
     <div class="skill-card">
       <div class="skill-card__label">核心研究领域</div>
-      <p class="skill-card__items">CIM / PIM 存内计算架构、LLM 与 DNN 加速器、软硬件协同设计</p>
+      <p class="skill-card__items">新型大模型架构设计、模型压缩与动态稀疏算法、CIM / PIM 存内计算架构、LLM 与 DNN 加速器、软硬件协同设计</p>
     </div>
   </div>
 

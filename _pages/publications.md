@@ -14,6 +14,12 @@ author_profile: true
 
 <ul class="pub-list">
   <li class="pub-item">
+    <div class="pub-title"><span class="pub-abbr">[ICLR'27]</span> RandomLLM: How Little Randomness Does a Strong Lottery Ticket Need?</div>
+    <div class="pub-authors"><span class="author-me">Zihao Xuan</span>, Chao Han, and Yewen Li*</div>
+    <div class="pub-venue-line">ICLR 2027 <span class="pub-venue-note">&middot; CCF-A Conference, Accepted</span></div>
+  </li>
+
+  <li class="pub-item">
     <div class="pub-title"><span class="pub-abbr">[ASP-DAC'27]</span> AutoIsing: An Automated Compiler for Programmable Ising Machine</div>
     <div class="pub-authors">Yi Deng&dagger;, <span class="author-me">Zihao Xuan&dagger;</span>, Ning Lin, Kwunhang Wong, Han Wang, and Zhongrui Wang</div>
     <div class="pub-venue-line">ASP-DAC 2027</div>
@@ -89,12 +95,6 @@ author_profile: true
     <div class="pub-title"><span class="pub-abbr">[Integration'25]</span> <a href="https://www.sciencedirect.com/science/article/abs/pii/S0167926025000604" target="_blank" rel="noopener noreferrer">A Neuromorphic Hardware Architecture Based on TTFS Coding with Temporal Quantization for Spiking Neural Networks</a></div>
     <div class="pub-authors">Yuxuan Yang, Qihu Xie, <span class="author-me">Zihao Xuan</span>, Song Chen, and Yi Kang*</div>
     <div class="pub-venue-line">Integration, the VLSI Journal 2025</div>
-  </li>
-
-  <li class="pub-item">
-    <div class="pub-title"><span class="pub-abbr">[DAC-WiP'24]</span> AiDAC: A Low-Cost In-Memory Computing Architecture with All-Analog Multi-Bit Compute and Interconnect</div>
-    <div class="pub-authors"><span class="author-me">Zihao Xuan</span>, Song Chen, and Yi Kang*</div>
-    <div class="pub-venue-line">DAC 2024 <span class="pub-venue-note">&middot; Work-in-Progress Poster Session</span></div>
   </li>
 
   <li class="pub-item">

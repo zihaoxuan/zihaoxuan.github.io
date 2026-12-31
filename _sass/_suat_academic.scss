@@ -1150,6 +1150,36 @@ html[data-lang="zh"] .lang-en {
   }
 }
 
+.cv-download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  border: 1px solid var(--suat-purple);
+  background: var(--suat-purple);
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-family: $global-font-family;
+  font-size: 0.83rem;
+  font-weight: 600;
+  padding: 0.38rem 0.9rem;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(115, 32, 124, 0.2);
+  transition: background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+
+  i {
+    color: #ffffff;
+  }
+
+  &:hover,
+  &:focus {
+    background: var(--suat-purple-deep);
+    border-color: var(--suat-purple-deep);
+    color: #ffffff !important;
+    box-shadow: 0 3px 10px rgba(83, 20, 91, 0.28);
+  }
+}
+
 .cv-print-btn {
   display: inline-flex;
   align-items: center;

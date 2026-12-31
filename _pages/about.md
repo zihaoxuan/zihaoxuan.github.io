@@ -26,6 +26,7 @@ redirect_from:
   <div class="scholar-hero__actions">
     <a class="scholar-pill" href="mailto:zihaoxuan@ust.hk"><i class="fas fa-envelope" aria-hidden="true"></i> zihaoxuan@ust.hk</a>
     <a class="scholar-pill" href="/cv/"><i class="fas fa-file-alt" aria-hidden="true"></i> <span class="lang-en">Curriculum Vitae</span><span class="lang-zh">个人简历</span></a>
+    <a class="scholar-pill" href="{{ '/files/Zihao_Xuan_CV_ZH.pdf' | relative_url }}" download="Zihao_Xuan_CV_ZH.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> <span class="lang-en">CV (PDF)</span><span class="lang-zh">下载简历 PDF</span></a>
     <a class="scholar-pill" href="https://scholar.google.com/citations?user=v9wNPcgAAAAJ" target="_blank" rel="noopener noreferrer"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
     <a class="scholar-pill" href="https://orcid.org/0000-0002-4573-4556" target="_blank" rel="noopener noreferrer"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a>
     <a class="scholar-badge-img" href="https://scholar.google.com/citations?user=v9wNPcgAAAAJ" target="_blank" rel="noopener noreferrer">

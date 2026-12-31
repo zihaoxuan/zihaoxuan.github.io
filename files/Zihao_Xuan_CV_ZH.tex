@@ -1,0 +1,370 @@
+% !TEX program = xelatex
+% Minimalist Black-and-White Academic CV (Chinese) — Zihao Xuan (宣自豪)
+% Compiled with XeLaTeX (TeX Live / TinyTeX + xeCJK + Noto CJK SC fonts)
+
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[top=1.55cm, bottom=1.65cm, left=1.8cm, right=1.8cm]{geometry}
+\usepackage{xeCJK}
+\usepackage{fontspec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{needspace}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage[hidelinks, pdfauthor={Zihao Xuan}, pdftitle={宣自豪 - 学术简历 (Curriculum Vitae)}]{hyperref}
+
+% ==============================================================================
+% Typography & Monochrome Academic Palette
+% (Using Noto Serif/Sans CJK SC + Liberation Serif/Sans; on Overleaf you may
+%  keep these or switch to FandolSong/FandolHei via \usepackage{ctex}.)
+% ==============================================================================
+\setmainfont{Liberation Serif}[
+  Scale=0.97
+]
+\setsansfont{Liberation Sans}[
+  Scale=0.91
+]
+\setCJKmainfont{Noto Serif CJK SC}[
+  BoldFont = {Noto Serif CJK SC Bold},
+  AutoFakeSlant = 0.15
+]
+\setCJKsansfont{Noto Sans CJK SC}[
+  BoldFont = {Noto Sans CJK SC Bold}
+]
+\setCJKfamilyfont{zhhei}{Noto Sans CJK SC}[
+  BoldFont = {Noto Sans CJK SC Bold}
+]
+\newcommand{\zhhei}{\CJKfamily{zhhei}}
+
+\definecolor{ink}{HTML}{111111}
+\definecolor{bodytext}{HTML}{222222}
+\definecolor{muted}{HTML}{595959}
+\definecolor{rulemain}{HTML}{1A1A1A}
+\definecolor{rulesub}{HTML}{BFBFBF}
+
+\color{bodytext}
+\setstretch{1.18}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+
+% ==============================================================================
+% Page Header & Footer (Minimalist Running Footer)
+% ==============================================================================
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{rulesub}\leaders\hrule height \footrulewidth\hfill}}
+\fancyfoot[L]{\footnotesize\color{muted}宣自豪\hspace{0.4em}\textperiodcentered\hspace{0.4em}学术简历\quad(\textit{Zihao Xuan --- Curriculum Vitae})}
+\fancyfoot[R]{\footnotesize\color{muted}第 \thepage{} 页 / 共 \pageref{LastPage} 页}
+
+\fancypagestyle{firstpage}{
+  \fancyhf{}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0.4pt}
+  \renewcommand{\footrule}{\hbox to\headwidth{\color{rulesub}\leaders\hrule height \footrulewidth\hfill}}
+  \fancyfoot[L]{\footnotesize\color{muted}更新日期：2026 年 12 月}
+  \fancyfoot[R]{\footnotesize\color{muted}第 \thepage{} 页 / 共 \pageref{LastPage} 页}
+}
+
+% ==============================================================================
+% Structural Macros
+% ==============================================================================
+\newcommand{\cvsection}[2]{%
+  \needspace{4.2\baselineskip}%
+  \vspace{7.5pt}%
+  {\noindent\color{ink}\zhhei\bfseries\fontsize{11pt}{13pt}\selectfont #1%
+   \hfill{\normalfont\sffamily\fontsize{7.6pt}{10pt}\selectfont\color{muted}\MakeUppercase{#2}}}%
+  \par\vspace{1.8pt}%
+  {\color{rulemain}\hrule height 0.85pt}%
+  \vspace{4pt}\nopagebreak%
+}
+
+\newcommand{\cvsubsection}[1]{%
+  \needspace{3\baselineskip}%
+  \vspace{3.5pt}%
+  {\noindent\color{ink}\zhhei\bfseries\fontsize{9.6pt}{12pt}\selectfont #1}%
+  \par\vspace{2pt}\nopagebreak%
+}
+
+\newcommand{\cventry}[4]{%
+  % #1: Date range, #2: Role/Title (bold), #3: Org/Location, #4: Detail line(s) (optional)
+  {\setlength{\parskip}{0pt}\noindent\begin{tabularx}{\textwidth}{@{}p{2.95cm}@{\hspace{0.35cm}}X@{}}
+    {\fontsize{8.9pt}{12pt}\selectfont\color{muted}#1} &
+    {\color{ink}\zhhei\bfseries #2}{\if\relax\detokenize{#3}\relax\else ，#3\fi}%
+    \if\relax\detokenize{#4}\relax\else \\[1pt] & {\fontsize{8.9pt}{12.2pt}\selectfont\color{muted}#4}\fi
+  \end{tabularx}}\par\vspace{3.8pt}%
+}
+
+\newcommand{\cvproj}[2]{%
+  \needspace{3.5\baselineskip}%
+  \vspace{3pt}%
+  {\noindent\color{ink}\zhhei\bfseries\fontsize{9.6pt}{12.2pt}\selectfont #1%
+   \hfill{\normalfont\fontsize{8.9pt}{12pt}\selectfont\color{muted}#2}}%
+  \par\vspace{1.2pt}\nopagebreak%
+}
+
+\newcommand{\cvres}[1]{%
+  \needspace{3.6\baselineskip}%
+  \vspace{3.2pt}%
+  {\noindent\color{ink}\zhhei\bfseries\fontsize{9.6pt}{12.2pt}\selectfont #1}%
+  \par\vspace{1.2pt}\nopagebreak%
+}
+
+\newlist{cvbullets}{itemize}{1}
+\setlist[cvbullets]{
+  label={\color{muted}\rule[0.24ex]{0.3em}{0.3em}},
+  leftmargin=1.2em,
+  labelsep=0.5em,
+  itemsep=1.2pt,
+  parsep=0pt,
+  topsep=1pt,
+  partopsep=0pt
+}
+
+\newlist{publist}{enumerate}{1}
+\setlist[publist]{
+  label={[\arabic*]},
+  leftmargin=2.1em,
+  labelsep=0.5em,
+  align=left,
+  itemsep=2.2pt,
+  parsep=0pt,
+  topsep=1.5pt,
+  partopsep=0pt,
+  before={\interlinepenalty=10000\setlength{\emergencystretch}{2.5em}}
+}
+
+\newcommand{\me}[1]{\textbf{\color{ink}#1}}
+\newcommand{\vtag}[1]{{\sffamily\bfseries\fontsize{8.4pt}{10pt}\selectfont\color{ink}[#1]}}
+\newcommand{\vnote}[1]{\allowbreak\mbox{\fontsize{8.6pt}{11pt}\selectfont\color{muted}（#1）}}
+\newcommand{\vnotebold}[1]{\allowbreak\mbox{\fontsize{8.6pt}{11pt}\selectfont\bfseries\color{ink}（#1）}}
+\newcommand{\sep}{\hspace{0.55em}\textcolor{rulesub}{|}\hspace{0.55em}}
+\newcommand{\midsep}{\hspace{0.45em}\textcolor{rulesub}{\textperiodcentered}\hspace{0.45em}}
+\newcommand{\drange}[2]{#1\hspace{0.18em}--\hspace{0.18em}#2}
+
+% ==============================================================================
+% Document Body
+% ==============================================================================
+\begin{document}
+\thispagestyle{firstpage}
+
+% --------------------------- HEADER ---------------------------
+\begin{center}
+  {\color{ink}\zhhei\bfseries\fontsize{20pt}{24pt}\selectfont 宣\hspace{0.35em}自\hspace{0.35em}豪}\hspace{0.7em}%
+  {\normalfont\fontsize{13pt}{16pt}\selectfont\color{muted}Zihao Xuan, Ph.D.}\\[4.5pt]
+  {\fontsize{9.2pt}{12.5pt}\selectfont\color{bodytext}%
+    香港科技大学 ACCESS 博士后研究员%
+    \sep 深圳理工大学（SUAT）即将入职助理教授（2027.03）}\\[3.5pt]
+  {\fontsize{8.8pt}{12pt}\selectfont\color{muted}%
+    电话：+852-44266069 / +86-18505690901%
+    \sep 邮箱：\href{mailto:zihaoxuan@ust.hk}{zihaoxuan@ust.hk}%
+    \sep 微信：ZihaoXUAN-numX}\\[1.8pt]
+  {\fontsize{8.8pt}{12pt}\selectfont\color{muted}%
+    个人主页：\href{https://zihaoxuan.github.io}{zihaoxuan.github.io}%
+    \sep \href{https://scholar.google.com/citations?user=v9wNPcgAAAAJ}{Google Scholar}%
+    \sep ORCID：\href{https://orcid.org/0000-0002-4573-4556}{0000-0002-4573-4556}%
+    \sep GitHub：\href{https://github.com/ZihaoXuan}{ZihaoXuan}}
+\end{center}
+\vspace{1.5pt}
+{\color{rulemain}\hrule height 1.1pt}
+\vspace{1.4pt}
+{\color{rulesub}\hrule height 0.4pt}
+\vspace{1.5pt}
+
+% --------------------------- BIOGRAPHY ---------------------------
+\cvsection{个人简介}{Biography}
+
+宣自豪博士，现任香港科技大学（HKUST）智能芯片与系统研发中心（ACCESS）博士后研究员，与霍晓博士、涂锋斌教授开展合作研究；已获深圳理工大学（SUAT）助理教授职位，将于 2027 年 3 月正式加入。2023 年于中国科学技术大学（USTC）微电子学院获电路与系统专业工学博士学位（导师：康一教授）；2017 年于西安电子科技大学（XDU）机电工程学院获电子封装技术专业工学学士学位（GPA 3.86/4.00，专业排名 1/33）。曾于长鑫存储科技有限公司（CXMT）任高级工程师，从事 DRAM 数据通路设计。
+
+研究面向高效人工智能计算系统，聚焦\textbf{“算法–电路–架构–芯片”}跨层协同优化，涵盖大语言模型压缩与推理加速器、数字/模拟/混合信号存内计算（CIM）宏电路以及新型存储器驱动的智能计算电路。累计在 DAC、CICC、ICML、ICLR、IEEE TCAD、IEEE TCAS-II、IEEE TVLSI、\textit{Advanced Functional Materials} 等国际顶级会议与期刊发表论文 26 篇（第一作者、唯一通讯作者或共同第一作者 10 篇），获 IEEE ASICON 2025 最佳论文奖及 IEEE TCAS-II Highlight Paper，并担任国际期刊 \textit{Electronics} 专题特刊客座编辑及多本 IEEE Transactions 与高影响力交叉学科期刊审稿人。
+
+% --------------------------- EDUCATION & EXPERIENCE ---------------------------
+\cvsection{教育与工作经历}{Education \& Experience}
+
+\cvsubsection{工作经历}
+\cventry{\drange{2027.03}{即将入职}}{助理教授（Assistant Professor）}{深圳理工大学（SUAT），中国深圳}{研究方向：AI 芯片架构、大语言模型推理加速器、存内计算与软硬件协同设计}
+\cventry{\drange{2023.10}{2027.03}}{博士后研究员}{香港科技大学（HKUST）智能芯片与系统研发中心（ACCESS），中国香港}{合作导师：霍晓博士、涂锋斌教授\midsep 研究方向：大语言模型推理加速器、数字存内计算架构、软硬件协同优化}
+\cventry{\drange{2023.06}{2023.10}}{高级工程师}{长鑫存储科技有限公司（CXMT），安徽合肥}{主要方向：DRAM 数据通路设计}
+
+\cvsubsection{教育背景}
+\cventry{\drange{2017.09}{2023.06}}{工学博士，电路与系统}{中国科学技术大学（USTC）微电子学院，安徽合肥}{博士导师：康一教授\midsep 学位论文：《面向边缘神经网络加速器的存内计算电路和系统研究》}
+\cventry{\drange{2013.09}{2017.06}}{工学学士，电子封装技术}{西安电子科技大学（XDU）机电工程学院，陕西西安}{GPA：3.86 / 4.00\midsep 专业第一（1/33）}
+
+% --------------------------- RESEARCH INTERESTS ---------------------------
+\cvsection{研究方向}{Research Interests}
+
+\begin{cvbullets}
+  \item \textbf{AI 加速器与计算机体系结构}：面向 Transformer、大语言模型和深度神经网络的专用数据流、算子融合、片上互连与存储层次优化。
+  \item \textbf{数字 / 模拟 / 混合信号存内计算}：基于 SRAM、ReRAM 等阵列的高能效乘累加计算，支持 ADC-free 读出、电荷域计算与混合精度架构。
+  \item \textbf{软硬件协同设计}：结合模型压缩、结构化 N:M 稀疏、量化与硬件映射优化，全面提升 AI 芯片性能、能效、面积效率与安全性。
+  \item \textbf{新型器件与智能计算电路}：探索 ReRAM、二维范德华异质结、离子/电解质栅晶体管等器件在存内计算和神经形态计算中的应用。
+\end{cvbullets}
+
+% --------------------------- ENGINEERING & TAPE-OUT PROJECTS ---------------------------
+\cvsection{重点芯片与工程项目}{Engineering \& Tape-Out Projects}
+
+\cvproj{算子融合驱动的存内计算架构与敏捷硬件开发}{\drange{2025}{至今}}
+\begin{cvbullets}
+  \item \textbf{算子分析}：开发计算图拆解与数据依赖提取模块，面向存内计算优化算子融合与调度策略。
+  \item \textbf{可重构 DCIM}：设计具备可编程片上互连的动态数字存内计算架构，实时适配 Conv、GEMM 及非线性算子。
+  \item \textbf{DCIM 自动化编译器}：构建敏捷硬件生成工具，可根据设计规格自动生成优化的 DCIM 宏电路与物理版图。
+\end{cvbullets}
+
+\cvproj{高能效 SRAM 数字存内计算加速器芯片设计与流片}{\drange{2024}{2025}}
+\begin{cvbullets}
+  \item \textbf{数字存内电路与验证}：完成 SRAM 数字存内计算宏电路设计、全定制版图绘制与后仿验证（Post-Sim），确保时序与功能签核。
+  \item \textbf{架构与 RTL 开发}：主导端到端 AI 加速器架构与高性能 Verilog/SystemVerilog RTL 实现，提出负载均衡的流水线注意力数据流。
+  \item \textbf{流片与硅片实测}：顺利完成芯片流片与实验室硅片实测验证，峰值能效达 \textbf{30.4 TOPS/W}，算力密度达 \textbf{0.9 TOPS/mm\textsuperscript{2}}。
+\end{cvbullets}
+
+\cvproj{大语言模型推理加速器 SoC 研发}{\drange{2023}{2024}}
+\begin{cvbullets}
+  \item \textbf{体系结构建模}：开发 SystemC/C++ 周期精确仿真器，量化评估 \textbf{Llama-8B} 规模下的系统瓶颈、片上 SRAM 容量与带宽需求。
+  \item \textbf{算子与核心优化}：基于 Online Softmax 重构 Softmax 单元以降低访存开销，设计高吞吐 INT8 Tensor Core。
+  \item \textbf{RTL 与 PPA 收敛}：在 Verilog/SystemVerilog 中实现并重构关键计算模块，完成时序收敛与面积/功耗 PPA 权衡优化。
+\end{cvbullets}
+
+% --------------------------- RESEARCH EXPERIENCE ---------------------------
+\cvsection{研究经历}{Research Experience}
+
+\cvres{一、面向深度神经网络与 Transformer 的可重构 AI 加速器架构}
+\begin{cvbullets}
+  \item \textbf{研究问题}：不同网络模型在卷积、点积、矩阵乘法与注意力计算上的数据复用特征差异显著，传统固定数据流难以兼顾阵列利用率、片上互连效率与映射灵活性。
+  \item \textbf{核心方法}：提出本地集成与 \textit{ConvCross} 映射策略及混合存内计算架构（\textbf{YOCO}），统一支持卷积、点积与注意力算子；设计多层级 Tile/PE/CIM 可重构多核加速器，通过局部、Tile 内总线与 Tile 间 Mesh 三级互连降低数据搬移；进一步结合混合 N:M 结构化稀疏（\textbf{HNM-CIM}）与软硬件协同安全调度（\textbf{SeDA}），全面提升利用率、能效与安全性。
+  \item \textbf{代表成果}：发表于 DAC 2025（2 篇）、ACM TODAES 2025、IEEE TCAD 2026（2 篇）等国际顶会与期刊。
+\end{cvbullets}
+
+\cvres{二、面向大语言模型的新型架构、动态稀疏压缩与数字存内计算}
+\begin{cvbullets}
+  \item \textbf{研究问题}：大语言模型参数规模庞大、自回归解码阶段存在严重的计算与访存冗余，亟需从新型参数化架构、动态稀疏压缩与存算一体硬件多维协同突破推理瓶颈。
+  \item \textbf{新型大模型架构与动态稀疏压缩（算法层）}：面向强彩票假说探索新型大模型架构 \textbf{RandomLLM}（\textbf{ICLR 2027}），以冻结低秩共享随机权重池替代各层独立随机权重，并结合投影专属多值掩码学习，在 3B 模型上以极低秩随机源将随机性开销降低约 $10^5$ 倍，配合掩码打包与阈值缓存加速 GPU 预填充、解码与训练；针对 Token 级动态稀疏推理中传统贪心路由易引发不可逆信息损失的问题，提出基于轻量级特征预测器（LFF）的前瞻性动态计算分配框架（\textbf{ICML 2026}），按 Token 演化特征动态分配计算资源以削减冗余开销。
+  \item \textbf{大模型推理数字存内架构（硬件层）}：面向 FlashMLA 注意力解码设计 28nm 数字存内计算宏 \textbf{D2CIM}（\textbf{IEEE CICC 2026}，口头报告），实现 \textbf{53.3 TFLOPS/W} 高能效与低延迟；提出算子融合驱动的 \textbf{FusionCIM} 架构，有效减少片内外数据搬移，支撑高吞吐低功耗 LLM 解码加速。
+\end{cvbullets}
+
+\cvres{三、高能效混合精度与模拟/电荷域存内计算宏电路}
+\begin{cvbullets}
+  \item \textbf{研究问题}：大规模 MAC 运算受存储墙与 AD/DA 转换开销制约，高精度 ADC/DAC 在模拟/混合信号 CIM 中显著推高面积与功耗。
+  \item \textbf{关键技术}：\textbf{BSIC}（IEEE TCAS-II，Highlight Paper）设计基于 SRAM 的 ADC-free 存内计算宏，以时间编码脉冲神经元替代传统 ADC，并在阵列内通过数字加法树累加实现灵活位宽与高精度 MAC；\textbf{RFIMC}（IEEE TVLSI）提出 DTAC 与可重构联合量化非线性 ADC（JQNL-ADC），大幅降低接口能耗与转换误差；\textbf{CDCC / Charge CIM}（IEEE ASICON 2025，最佳论文奖）提出互补补偿电荷域存内计算宏，有效缓解高精度 ADC/DAC 依赖。
+\end{cvbullets}
+
+\cvres{四、基于新型非易失存储器与前沿器件的存内及神经形态计算}
+\begin{cvbullets}
+  \item \textbf{研究问题}：ReRAM、FeFET、二维材料与离子晶体管等新型存储器件兼具高密度、非易失与低功耗优势，但器件非理想性、IR-drop、符号权重表示及系统映射工具链仍制约其规模化应用。
+  \item \textbf{方法贡献}：提出异构精度符号权重 1T1R ReRAM 阵列（\textbf{HPSW-CIM}，IEEE ISCAS 2022），通过恒定项电路提升计算密度并抑制 IR-drop 误差；构建 FeFET-SRAM 混合存内计算架构（\textbf{HFSCIM}，ICCAD 2026）支持连续时间推理与在线强化学习，并面向可编程伊辛机开发自动编译器（\textbf{AutoIsing}，ASP-DAC 2027）；基于离子/电解质栅晶体管与二维范德华异质结验证 STDP 原位学习与亚飞焦级存内计算器件（\textit{AFM}、\textit{Chip}、IEEE EDL）。
+\end{cvbullets}
+
+% --------------------------- PUBLICATIONS ---------------------------
+\cvsection{学术论文（共 26 篇）}{Publications}
+{\fontsize{8.7pt}{11pt}\selectfont\color{muted}* 通讯作者，\textdagger{} 共同第一作者\midsep 完整引用记录见 \href{https://scholar.google.com/citations?user=v9wNPcgAAAAJ}{Google Scholar}}
+
+\cvsubsection{一、第一作者 / 通讯作者 / 共同第一作者论文（10 篇）}
+\begin{publist}
+  \item \vtag{ICLR'27} \me{Zihao Xuan}, Chao Han, and Yewen Li*. ``RandomLLM: How Little Randomness Does a Strong Lottery Ticket Need?'' \textit{International Conference on Learning Representations (ICLR)}, 2027. \vnotebold{CCF-A 会议，已录用}
+
+  \item \vtag{DAC'25} \me{Zihao Xuan}, Yuxuan Yang, Wei Xuan, Zijia Su, Song Chen, and Yi Kang*. ``YOCO: A Hybrid In-Memory Computing Architecture with 8-bit Sub-PetaOps/W In-situ Multiply Arithmetic for Large-Scale AI.'' \textit{62nd ACM/IEEE Design Automation Conference (DAC)}, pp.~1--7, 2025. \vnotebold{CCF-A 会议，录用率 23\%}
+
+  \item \vtag{TCAS-II'22} \me{Zihao Xuan}, Chang Liu, Yue Zhang, Yuan Li, and Yi Kang*. ``A Brain-inspired ADC-free SRAM-Based In-Memory Computing Macro with High-Precision MAC for AI Application.'' \textit{IEEE Transactions on Circuits and Systems II: Express Briefs (TCAS-II)}, 2022. \vnotebold{Highlight / Spotlight Paper}
+
+  \item \vtag{TVLSI'22} \me{Zihao Xuan} and Yi Kang*. ``High-efficiency Data Conversion Interface for Reconfigurable Function-in-Memory Computing.'' \textit{IEEE Transactions on Very Large Scale Integration (VLSI) Systems (TVLSI)}, 2022. \vnote{CCF-B 期刊}
+
+  \item \vtag{ISCAS'22} \me{Zihao Xuan}, Yue Zhang, Yuan Li, Chang Liu, and Yi Kang*. ``HPSW-CIM: A Novel ReRAM-Based Computing-in-Memory Architecture with Constant-Term Circuit for Full Parallel Hybrid-Precision-Signed-Weight MAC Operation.'' \textit{IEEE International Symposium on Circuits and Systems (ISCAS)}, 2022. \vnote{CCF-B 会议}
+
+  \item \vtag{ASICON'25} Wanting Zhou, \me{Zihao Xuan*}, Song Chen, and Yi Kang. ``CDCC: A High-Efficiency SRAM-Based Charge-Domain Compute-in-Memory Macro with Complement Compensation Design for AI Applications.'' \textit{IEEE 16th International Conference on ASIC (ASICON)}, pp.~1--4, 2025. \vnotebold{口头报告，最佳论文奖}
+
+  \item \vtag{ASP-DAC'27} Yi Deng\textdagger, \me{Zihao Xuan\textdagger}, Ning Lin, Kwunhang Wong, Han Wang, and Zhongrui Wang. ``AutoIsing: An Automated Compiler for Programmable Ising Machine.'' \textit{Asia and South Pacific Design Automation Conference (ASP-DAC)}, 2027.
+
+  \item \vtag{TCAD'26} Wei Xuan\textdagger, \me{Zihao Xuan\textdagger}, Rongliang Fu, Ning Lin, Kwunhang Wong, Zikang Yuan, Lang Feng, et al. ``Towards Secure and Efficient DNN Accelerators via Hardware-Software Co-Design.'' \textit{IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)}, 2026. \vnotebold{CCF-A 期刊}
+
+  \item \vtag{Chip'22} Zijia Su\textdagger, \me{Zihao Xuan\textdagger}, Jing Liu, Yi Kang, Chun-Sen Liu, and Cheng-Jie Zuo*. ``Sub-femto-Joule Energy Consumption Memory Device Based on van der Waals Heterostructure for In-Memory Computing.'' \textit{Chip}, 2022. \vnote{JCR Q1，IF = 7.1}
+
+  \item \vtag{AFM'19} Yue Li\textdagger, \me{Zihao Xuan\textdagger}, Jikai Lu, Zhongrui Wang, Xumeng Zhang, Zuheng Wu, Yongzhou Wang, Han Xu, Chunmeng Dou, Yi Kang, Qi Liu, Hangbing Lv, and Dashan Shang*. ``One Transistor One Electrolyte-Gated Transistor Based Spiking Neural Network for Power-Efficient Neuromorphic Computing System.'' \textit{Advanced Functional Materials (AFM)}, 2019. \vnotebold{Top 期刊，IF = 19.4}
+\end{publist}
+
+\cvsubsection{二、主要合作论文（16 篇）}
+\begin{publist}[resume]
+  \item \vtag{ICCAD'26} Hegan Chen, \me{Zihao Xuan}, Yewen Li, Ning Lin, Jia Chen, Yan Zeng, Jichang Yang, Songqi Wang, Han Wang, and Zhongrui Wang. ``HFSCIM: Hybrid FeFET-SRAM CIM Architecture for Continuous-Time Inference and Online Reinforcement Learning.'' \textit{IEEE/ACM International Conference on Computer-Aided Design (ICCAD)}, 2026. \vnote{CCF-B 会议}
+
+  \item \vtag{ICML'26} Chao Han, Yijuan Liang, \me{Zihao Xuan}, Daokuan Wu, Wei Zhang, and Xiaoyu Shen. ``Bring Future Vision: Dynamic Computation Allocation Guided by Lightweight Feature Forecaster.'' \textit{International Conference on Machine Learning (ICML)}, 2026. \vnotebold{CCF-A 会议，Regular Paper}
+
+  \item \vtag{CICC'26} Jia Chen, \me{Zihao Xuan}, Yewen Li, Zhuoya Yan, Zimu Li, Yat-Fong Yung, Yi Deng, Xiao Huo, Chi-Ying Tsui, Kwang-Ting Cheng, and Fengbin Tu. ``D2CIM: A 28nm 53.3 TFLOPS/W Decoding Digital CIM Macro for Efficient FlashMLA-based LLM Inference.'' \textit{IEEE Custom Integrated Circuits Conference (CICC)}, Seattle, USA, 2026. \vnotebold{顶级芯片会议，口头报告}
+
+  \item \vtag{TCAD'26} Wei Xuan, Rongliang Fu, \me{Zihao Xuan}, Libo Shen, Lang Feng, Yuzhong Jiao, Tsung-Yi Ho, and Zhongrui Wang. ``Efficient Scheduling Exploration for Secure DNN Accelerators.'' \textit{IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)}, 2026. \vnotebold{CCF-A 期刊}
+
+  \item \vtag{TCAD'26} Yewen Li, Jia Chen, \me{Zihao Xuan}, Pingcheng Dong, Yonghao Tan, Xiao Huo, Guangming Tan, and Fengbin Tu. ``Accelerating Long-Read Genome Polishing by Leveraging Sequence Similarity with Algorithm-Architecture Co-Design.'' \textit{IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)}, 2026. \vnotebold{CCF-A 期刊}
+
+  \item \vtag{DAC'25} Wei Xuan, Zhongrui Wang*, Lang Feng*, Ning Lin, \me{Zihao Xuan}, Rongliang Fu, Tsung-Yi Ho, Yuzhong Jiao, and Luhong Liang. ``SeDA: Secure and Efficient DNN Accelerators with Hardware/Software Synergy.'' \textit{62nd ACM/IEEE Design Automation Conference (DAC)}, pp.~1--7, 2025. \vnotebold{CCF-A 会议，录用率 23\%}
+
+  \item \vtag{TODAES'25} Yuang Ma, Yulong Meng, \me{Zihao Xuan}, Song Chen, and Yi Kang*. ``HNM-CIM: An Algorithm-Hardware Co-designed SRAM-based CIM for Transformer Acceleration Exploiting Hybrid N:M Sparsity.'' \textit{ACM Transactions on Design Automation of Electronic Systems (TODAES)}, vol.~30, no.~3, pp.~1--22, 2025. \vnote{CCF-B 期刊}
+
+  \item \vtag{Neurocomputing'25} Yuxuan Yang, \me{Zihao Xuan}, Song Chen, and Yi Kang*. ``A Dynamic Decoder with Speculative Termination for Low Latency Inference in Spiking Neural Networks.'' \textit{Neurocomputing}, vol.~624, 129458, 2025.
+
+  \item \vtag{Integration'25} Yuxuan Yang, Qihu Xie, \me{Zihao Xuan}, Song Chen, and Yi Kang*. ``A Neuromorphic Hardware Architecture Based on TTFS Coding with Temporal Quantization for Spiking Neural Networks.'' \textit{Integration, the VLSI Journal}, 2025.
+
+  \item \vtag{ASP-DAC'24} Yuxuan Yang, \me{Zihao Xuan}, and Yi Kang*. ``TQ-TTFS: High-Accuracy and Energy-Efficient Spiking Neural Networks Using Temporal Quantization Time-to-First-Spike Neuron.'' \textit{29th Asia and South Pacific Design Automation Conference (ASP-DAC)}, pp.~836--841, 2024.
+
+  \item \vtag{AFM'24} Zijia Su, Yong Yan, Maorong Sun, \me{Zihao Xuan}, Hengxiao Cheng, Dongyang Luo, Zhixiang Gao, Huabin Yu, Haochen Zhang, Chengjie Zuo*, and Haiding Sun*. ``Broadband Artificial Tetrachromatic Synaptic Devices Composed of 2D/3D Integrated WSe\textsubscript{2}-GaN-based Dual-Channel Floating Gate Transistors.'' \textit{Advanced Functional Materials (AFM)}, 2024.
+
+  \item \vtag{BioCAS'23} Wenbing Fang, \me{Zihao Xuan}, Song Chen, and Yi Kang*. ``An 1.38 nJ/Inference Clock-Free Mixed-Signal Neuromorphic Architecture Using ReL-PSP Function and Computing-in-Memory.'' \textit{IEEE Biomedical Circuits and Systems Conference (BioCAS)}, pp.~1--5, 2023.
+
+  \item \vtag{ASICON'23} Yuchao Zhang, \me{Zihao Xuan}, and Yi Kang*. ``A 28nm 15.09 nJ/inference Neuromorphic Processor with SRAM-Based Charge Domain in-Memory-Computing.'' \textit{IEEE International Conference on ASIC (ASICON)}, 2023.
+
+  \item \vtag{ASICON'21} Chang Liu, \me{Zihao Xuan}, and Yi Kang*. ``A 40-nm 202.3 nJ/classification Neuromorphic Architecture Employing in-SRAM Charge-Domain Compute.'' \textit{IEEE International Conference on ASIC (ASICON)}, 2021.
+
+  \item \vtag{EDL'21} Jikai Lu, Yue Li, \me{Zihao Xuan}, Han Xu, Shuyu Wu, Zhongrui Wang, Shibing Long, Qi Liu, and Dashan Shang*. ``One Transistor One Electrolyte-Gated Transistor for Supervised Learning in SNNs.'' \textit{IEEE Electron Device Letters (EDL)}, 2021.
+
+  \item \vtag{EDL'19} Xiaogen Yin, Yongkui Zhang, Huilong Zhu*, \dots, \me{Zihao Xuan (ZH Xuan)}, \dots, and Tianchun Ye. ``Vertical Sandwich Gate-All-Around Field-Effect Transistors with Self-Aligned High-k Metal Gates and Small Effective-Gate-Length Variation.'' \textit{IEEE Electron Device Letters (EDL)}, 2019.
+\end{publist}
+
+% --------------------------- PATENTS ---------------------------
+\cvsection{主要专利}{Selected Patents}
+
+\begin{cvbullets}
+  \item 一种计算无损的数字存内计算加速器用于流水线 MLA 计算
+  \item 基于 1T1R 的可实现带符号权重系数的突触阵列电路
+  \item 一种高效直接功能函数映射模数转换电路
+\end{cvbullets}
+
+% --------------------------- TECHNICAL SKILLS ---------------------------
+\cvsection{专业技能}{Technical Skills}
+
+{\setlength{\parskip}{0pt}\renewcommand{\arraystretch}{1.22}%
+\noindent\begin{tabularx}{\textwidth}{@{}l@{\hspace{0.55cm}}X@{}}
+  {\zhhei\bfseries\color{ink}\makebox[2.65cm][l]{体系结构建模}} & SystemC、C++、Python（周期精确仿真与性能瓶颈分析） \\
+  {\zhhei\bfseries\color{ink}\makebox[2.65cm][l]{芯片与电路设计}} & Verilog / SystemVerilog、Cadence Virtuoso、VCS、Verdi、DC 综合、全定制版图与后仿验证 \\
+  {\zhhei\bfseries\color{ink}\makebox[2.65cm][l]{算法与框架}} & Python、PyTorch、Hugging Face \\
+  {\zhhei\bfseries\color{ink}\makebox[2.65cm][l]{核心研究领域}} & 新型大模型架构设计、模型压缩与动态稀疏算法、CIM / PIM 存内计算架构、LLM 与 DNN 加速器、软硬件协同设计
+\end{tabularx}}\par
+
+% --------------------------- HONORS & AWARDS ---------------------------
+\cvsection{荣誉与奖项}{Honors \& Awards}
+
+{\setlength{\parskip}{0pt}\renewcommand{\arraystretch}{1.22}%
+\noindent\begin{tabularx}{\textwidth}{@{}l@{\hspace{0.55cm}}X@{}}
+  {\fontsize{8.9pt}{12pt}\selectfont\color{muted}\makebox[2.65cm][l]{2025}} & \textbf{IEEE ASICON 最佳论文奖}（唯一通讯作者） \\
+  {\fontsize{8.9pt}{12pt}\selectfont\color{muted}\makebox[2.65cm][l]{\drange{2023}{至今}}} & 香港创新及科技基金（ITF）资助 \\
+  {\fontsize{8.9pt}{12pt}\selectfont\color{muted}\makebox[2.65cm][l]{2017, 19, 21, 22}} & 中国科学技术大学一等学业奖学金 \\
+  {\fontsize{8.9pt}{12pt}\selectfont\color{muted}\makebox[2.65cm][l]{2019}} & 光华奖学金 \\
+  {\fontsize{8.9pt}{12pt}\selectfont\color{muted}\makebox[2.65cm][l]{2017}} & 西安电子科技大学优秀毕业生 \\
+  {\fontsize{8.9pt}{12pt}\selectfont\color{muted}\makebox[2.65cm][l]{2016}} & 国家奖学金 \\
+  {\fontsize{8.9pt}{12pt}\selectfont\color{muted}\makebox[2.65cm][l]{2015}} & 国家励志奖学金
+\end{tabularx}}\par
+
+% --------------------------- ACADEMIC SERVICE ---------------------------
+\cvsection{学术服务}{Academic Service}
+
+\begin{cvbullets}
+  \item \textbf{期刊客座编辑}：担任国际期刊 \textit{Electronics} 专题特刊客座编辑，负责 AI 芯片架构与存内计算方向稿件审理。
+  \item \textbf{IEEE Transactions 系列审稿人}：\textit{IEEE TCAS-I} (2022, 2025)、\textit{IEEE TCAD} (2025)、\textit{IEEE TVLSI} (2025)、\textit{IEEE TCAS-II} 等。
+  \item \textbf{交叉学科与器件期刊审稿人}：\textit{Advanced Functional Materials} (2025)、\textit{Advanced Science} (2025)、\textit{Sensors} (2025) 等。
+\end{cvbullets}
+
+\end{document}
