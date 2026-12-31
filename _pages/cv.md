@@ -38,7 +38,7 @@ author_profile: true
   </div>
 
   <h2 class="section-heading">Biography</h2>
-  <p>I am currently a Postdoctoral Fellow at the AI Chip Center for Emerging Smart Systems (ACCESS, led by Prof. Kwang-Ting Cheng), The Hong Kong University of Science and Technology (HKUST), working with Dr. Xiao Huo and Prof. Fengbin Tu. I received my Ph.D. in Circuits and Systems from the University of Science and Technology of China (USTC) in 2023 under the supervision of Prof. Yi Kang, and my B.S. in Electronic Packaging Technology from Xidian University (XDU) in 2017 (Rank 1/33).</p>
+  <p>I am currently a Postdoctoral Fellow at the AI Chip Center for Emerging Smart Systems (ACCESS), led by Prof. Kwang-Ting Cheng at The Hong Kong University of Science and Technology (HKUST), working with Dr. Xiao Huo and Prof. Fengbin Tu. I received my Ph.D. in Circuits and Systems from the University of Science and Technology of China (USTC) in 2023 under the supervision of Prof. Yi Kang, and my B.S. in Electronic Packaging Technology from Xidian University (XDU) in 2017 (Rank 1/33).</p>
   <p>My research targets efficient AI computing systems through cross-layer <strong>Algorithm&ndash;Circuit&ndash;Architecture&ndash;Chip</strong> co-optimization, spanning neural network hardware accelerators, computing-in-memory (CIM) macros, and emerging device-driven intelligent circuits. I have published over 20 papers in leading international conferences and journals including DAC, CICC, ICLR, ICML, IEEE TCAD, IEEE TCAS-II, and IEEE TVLSI, and serve as a Guest Editor for <em>Electronics</em> and regular reviewer for IEEE Transactions and top interdisciplinary journals.</p>
 
   <h2 class="section-heading">Education &amp; Experience</h2>
@@ -277,7 +277,7 @@ author_profile: true
   </div>
 
   <h2 class="section-heading">个人简介</h2>
-  <p>我目前在香港科技大学（HKUST）智能芯片与系统研发中心（ACCESS，由 Kwang-Ting Cheng 教授领导）担任博士后研究员，与霍晓博士、涂锋斌教授开展合作研究。2023 年于中国科学技术大学（USTC）获电路与系统专业工学博士学位（导师：康一教授），2017 年于西安电子科技大学（XDU）获电子封装技术专业工学学士学位（专业排名 1/33）。</p>
+  <p>我目前在香港科技大学（HKUST）由 Kwang-Ting Cheng 教授领导的智能芯片与系统研发中心（ACCESS）担任博士后研究员，与霍晓博士、涂锋斌教授开展合作研究。2023 年于中国科学技术大学（USTC）获电路与系统专业工学博士学位（导师：康一教授），2017 年于西安电子科技大学（XDU）获电子封装技术专业工学学士学位（专业排名 1/33）。</p>
   <p>我的研究面向高效人工智能计算系统，聚焦<strong>“算法–电路–架构–芯片”</strong>跨层协同优化，涵盖神经网络硬件加速器、存内计算（CIM）宏电路以及新型器件驱动的智能计算电路。已在 DAC、CICC、ICLR、ICML、IEEE TCAD、IEEE TCAS-II、IEEE TVLSI 等国际顶级会议与期刊发表论文 20 余篇，并长期担任 IEEE Transactions 系列期刊及高影响力交叉学科期刊审稿人与国际期刊客座编辑。</p>
 
   <h2 class="section-heading">教育与工作经历</h2>
