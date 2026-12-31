@@ -266,10 +266,10 @@ redirect_from:
   <li class="cv-item">
     <span class="cv-date">2013.09 – 2017.06</span>
     <span class="cv-body lang-en">
-      <span class="cv-role">B.S. in Electronic Packaging Technology</span>, <span class="cv-org">School of Mechano-Electronic Engineering, Xidian University (XDU)</span> <span class="cv-note">GPA: 3.86/4.00 &middot; Rank: 1/33</span>
+      <span class="cv-role">B.S. in Electronic Packaging Technology</span>, <span class="cv-org">School of Mechano-Electronic Engineering, Xidian University (XDU)</span> <span class="cv-note">GPA: 3.6/4.0 &middot; Rank: 1/33</span>
     </span>
     <span class="cv-body lang-zh">
-      <span class="cv-role">工学学士，电子封装技术</span>，<span class="cv-org">西安电子科技大学（XDU）机电工程学院</span> <span class="cv-note">GPA: 3.86/4.00 &middot; 专业第一（1/33）</span>
+      <span class="cv-role">工学学士，电子封装技术</span>，<span class="cv-org">西安电子科技大学（XDU）机电工程学院</span> <span class="cv-note">GPA: 3.6/4.0 &middot; 专业第一（1/33）</span>
     </span>
   </li>
 </ul>
